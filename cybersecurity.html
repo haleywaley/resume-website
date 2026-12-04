@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.cyber">Haley Johnson | Cybersecurity Awareness</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Haley Johnson</a>
+    <nav>
+      <a href="resume.html" data-i18n="nav.resume">Resume</a>
+      <a href="projects.html" data-i18n="nav.project">Projects</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">EN</button>
+      <button type="button" data-set-lang="es">ES</button>
+      <button type="button" data-set-lang="it">IT</button>
+    </div>
+  </header>
+
+  <main class="page-card cyber-page">
+    <h1 data-i18n="cy.title">Inside a Hacker's Playbook</h1>
+    <p class="cy-sub" data-i18n="cy.sub">How one stolen password becomes a company-wide breach. A fake Microsoft login page goes out to employees → credentials captured → password hashes cracked → other platforms unlocked.</p>
+
+    <section class="cy-sim">
+      <div class="sim-stage">
+        <span class="sim-badge" data-i18n="cy.sim.badge">SIMULATION</span>
+
+        <!-- "Gotcha" flash between step 1 and step 2 -->
+        <div class="sim-flash" hidden aria-hidden="true">
+          <div class="flash-face">😈</div>
+          <p class="flash-msg" data-i18n="cy.sim.flash">Gotcha — your password was just stolen.</p>
+        </div>
+
+        <!-- Step 1: fake login -->
+        <div class="sim-step" data-step="1">
+          <div class="fake-login">
+            <div class="fl-logo" aria-hidden="true"><i></i><i></i><i></i><i></i><b>Microsoft</b></div>
+            <p class="fl-h">Sign in</p>
+            <input class="fl-in" type="text" value="" readonly tabindex="-1" aria-label="email">
+            <input class="fl-in" type="password" value="" readonly tabindex="-1" aria-label="password">
+            <div class="fl-actions">
+              <span class="fl-cue" data-i18n="cy.sim.cue">👆 Press Sign in</span>
+              <button type="button" class="fl-btn" data-i18n="cy.sim.signin">Sign in</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: attacker sheet -->
+        <div class="sim-step" data-step="2" hidden>
+          <div class="sheet">
+            <div class="sheet-bar">captured_logins.xlsx</div>
+            <table>
+              <tr><th>Time</th><th>Email</th><th>Password (MD5 hash)</th></tr>
+              <tr class="sheet-row"><td>10:42 AM</td><td>h.john@hireme.com</td><td class="sheet-pw">e56f3bb5392369b6468e744ab1da078b</td></tr>
+            </table>
+          </div>
+          <button type="button" class="sim-crack" data-i18n="cy.sim.crack">Crack the password →</button>
+        </div>
+
+        <!-- Step 3: crack terminal -->
+        <div class="sim-step" data-step="3" hidden>
+          <div class="cy-term">
+            <div class="cy-term-bar"><span></span><span></span><span></span></div>
+            <div class="cy-term-body">
+              <form class="term-live" autocomplete="off">
+                <span class="term-prompt">$ john --format=raw-md5 </span><input class="term-in" type="text" placeholder="hash.txt" aria-label="filename" spellcheck="false" autocomplete="off"><span class="term-caret">▋</span>
+              </form>
+              <pre class="term-out"></pre>
+              <div class="crack-boom" hidden></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="sim-cap" data-i18n="cy.sim.cap1">Step 1 · You're the employee. A fake email sent you here. Press Sign in.</p>
+      <div class="sim-foot">
+        <span class="sim-dots"><i class="on"></i><i></i><i></i></span>
+        <button type="button" class="sim-restart" hidden data-i18n="cy.sim.restart">↺ Start over</button>
+      </div>
+      <p class="sim-note" data-i18n="cy.sim.note">The login is fake. Nothing you see is real, entered, or saved.</p>
+    </section>
+
+    <section class="cy-def">
+      <h2 data-i18n="cy.def.h">Protect yourself</h2>
+      <ul class="cy-def-list">
+        <li data-i18n="cy.d1">Check the sender and hover over links before you click</li>
+        <li data-i18n="cy.d2">Use long, random passwords — length beats complexity</li>
+        <li data-i18n="cy.d3">A different password for every account</li>
+        <li data-i18n="cy.d4">Never approve an MFA request you didn't start</li>
+      </ul>
+    </section>
+
+    <p class="cy-tools"><strong data-i18n="cy.tools.lbl">Tools</strong> · <span data-i18n="cy.tools">John the Ripper · Python · phishing simulation · security awareness training</span></p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

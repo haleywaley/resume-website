@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.projects">Haley Johnson | Projects</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Haley Johnson</a>
+    <nav>
+      <a href="resume.html" data-i18n="nav.resume">Resume</a>
+      <a href="projects.html" data-i18n="nav.project">Projects</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">EN</button>
+      <button type="button" data-set-lang="es">ES</button>
+      <button type="button" data-set-lang="it">IT</button>
+    </div>
+  </header>
+
+  <main class="page-card projects-page">
+    <h1 data-i18n="projs.title">Projects</h1>
+
+    <a class="proj-card" href="project.html">
+      <div class="proj-text">
+        <p class="proj-num">01</p>
+        <h2 data-i18n="projs.ai">AI Automation</h2>
+        <p class="proj-blurb" data-i18n="projs.ai.p">An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude.</p>
+        <span class="proj-link" data-i18n="projs.view">View project →</span>
+      </div>
+      <figure class="window proj-preview">
+        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><p>n8n · email-automation</p></div>
+        <img src="n8n-workflow.png" alt="Preview of the n8n email automation workflow">
+      </figure>
+    </a>
+
+    <a class="proj-card" href="cybersecurity.html">
+      <div class="proj-text">
+        <p class="proj-num">02</p>
+        <h2 data-i18n="projs.cy">Cybersecurity</h2>
+        <p class="proj-blurb" data-i18n="projs.cy.p">One stolen password, from a fake email to a full breach — with a live crack demo you can run.</p>
+        <span class="proj-link" data-i18n="projs.view">View project →</span>
+      </div>
+      <figure class="window proj-preview">
+        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><p>Inside a Hacker's Playbook</p></div>
+        <img src="cyber-title-slide.jpg" alt="Preview of the cybersecurity awareness presentation title slide">
+      </figure>
+    </a>
+
+    <div class="proj-card soon" aria-disabled="true">
+      <div class="proj-text">
+        <p class="proj-num">03</p>
+        <h2 data-i18n="projs.de">Data Engineering</h2>
+        <span class="proj-soon" data-i18n="projs.soon">Coming soon</span>
+      </div>
+      <div class="proj-placeholder" aria-hidden="true">✦</div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

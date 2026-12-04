@@ -11,7 +11,7 @@ const translations = {
     "nav.experience": "Experiencia",
     "nav.contact": "Contacto",
     "nav.resume": "Currículum",
-    "nav.project": "Proyecto",
+    "nav.project": "Proyectos",
 
     "home.hi": "Hola, soy Haley.",
     "home.cta": "Contáctame",
@@ -28,7 +28,7 @@ const translations = {
     "skill.lang": "<strong>Lenguajes:</strong> Python (básico), SQL, HTML, CSS",
     "skill.tools": "<strong>Herramientas:</strong> n8n, Tableau, GitHub, MySQL, Google Analytics",
     "skill.systems": "<strong>Sistemas:</strong> Windows, Linux, macOS, Azure Cloud, seguridad de redes",
-    "skill.certs": "<strong>Certificaciones:</strong> AWS Cloud Practitioner, SAFe Scrum Master, CSM, Network+ (pendiente)",
+    "skill.certs": "<strong>Certificaciones:</strong> AWS Cloud Practitioner, SAFe Scrum Master, Network+ (pendiente)",
     "exp.ford": "<strong>Pasante de Analítica/Marketing</strong>, Ford Gum (2025 – actualidad)",
     "exp.lsu": "<strong>Analista de Operaciones de TI</strong>, Louisiana State University (2024 – actualidad)",
     "exp.wet": "<strong>Pasante de Marketing Digital/Tecnología</strong>, Wet Sounds (verano de 2024)",
@@ -36,7 +36,7 @@ const translations = {
     "res.title": "Currículum",
     "res.education": "Educación",
     "res.degree": "Licenciatura (B.S.) en Sistemas de Información Gerencial, diciembre de 2026",
-    "res.certs": "<strong>Certificaciones:</strong> AWS Cloud Practitioner, SAFe Scrum Master, CSM, Network+ (pendiente)",
+    "res.certs": "<strong>Certificaciones:</strong> AWS Cloud Practitioner, SAFe Scrum Master, Network+ (pendiente)",
     "res.orgs": "<strong>Organizaciones:</strong> Association of IT Professionals (AITP), Security Society, LSU Mentor Program",
     "res.experience": "Experiencia",
     "res.ford.h": "Pasante de Analítica/Marketing, Ford Gum",
@@ -92,9 +92,65 @@ const translations = {
     "res.p1.2": "Creé un control de confianza del 95% que envía automáticamente las respuestas sólidas y manda las demás a un miembro del equipo para revisión",
     "res.p1.link": "Mira cómo funciona en mi <a href=\"project.html\">página de proyecto</a>.",
     "res.p2.h": "Presentación de concientización en ciberseguridad",
-    "res.p2.t": "John the Ripper · Python · Simulación de phishing",
+    "res.p2.t": "<span>John the Ripper</span><span>Python</span><span>Simulación de phishing</span>",
     "res.p2.1": "Diseñé y presenté a toda la empresa una demostración en vivo de robo de credenciales, con un kit de phishing, una página de autenticación de Microsoft clonada y un receptor de credenciales en Python",
-    "res.p2.2": "Descifré hashes de contraseñas MD5 con John the Ripper y una lista de palabras personalizada generada con IA, y presenté la metodología de interceptación de MFA y los conceptos de proxy de phishing en tiempo real a un público no técnico"
+    "res.p2.2": "Descifré hashes de contraseñas MD5 con John the Ripper y una lista de palabras personalizada generada con IA, y presenté la metodología de interceptación de MFA y los conceptos de proxy de phishing en tiempo real a un público no técnico",
+    "title.projects": "Haley Johnson | Proyectos",
+    "projs.title": "Proyectos",
+    "projs.ai": "Automatización con IA",
+    "projs.ai.p": "Un flujo de trabajo en n8n que lee los correos de clientes, busca pedidos y redacta respuestas con Claude.",
+    "projs.view": "Ver proyecto →",
+    "projs.de": "Ingeniería de datos",
+    "projs.cy": "Ciberseguridad",
+    "projs.soon": "Próximamente",
+    "title.cyber": "Haley Johnson | Concientización en ciberseguridad",
+    "cy.title": "El manual de un hacker",
+    "cy.intro": "“El manual de un hacker: cómo una contraseña robada se convierte en una brecha”, una sesión de concientización que creé y presenté a toda la empresa durante mi pasantía en Ford Gum.",
+    "cy.problem.h": "El problema",
+    "cy.problem": "La mayoría de las brechas no empiezan con un hackeo sofisticado, sino con una persona que hace clic en un correo convincente. Nuestro equipo usaba a diario herramientas compartidas como el correo, Square y Google Analytics, y la mayoría no tenía perfil técnico, así que consejos como “usa contraseñas seguras” se ignoraban fácilmente. Quise mostrar, no solo explicar, cómo una sola contraseña robada puede convertirse en una brecha en toda la empresa.",
+    "cy.look.h": "Un vistazo a la presentación",
+    "cy.look": "Para mantener la atención de un público no técnico, conté la historia a través de un atacante ficticio llamado “Shadow” y recorrí su ataque en tres fases, para cerrar con pasos sencillos que todos podían aplicar ese mismo día.",
+    "cy.how.h": "Cómo se desarrolla la historia",
+    "cy.how.1": "<strong>Fase 1 – El correo:</strong> Shadow envía una falsa alerta de “inicio de sesión inusual” que parece de Microsoft. Un empleado se asusta, escribe su contraseña en una página imitación y nunca se da cuenta del robo (robo de credenciales).",
+    "cy.how.2": "<strong>Fase 2 – Descifrado:</strong> Con una sola cuenta, Shadow encuentra hashes de contraseñas almacenados. Como la gente elige contraseñas parecidas, adivinar y comparar convierte cadenas ilegibles en contraseñas reales en segundos (descifrado de hashes).",
+    "cy.how.3": "<strong>Fase 3 – El impacto duradero:</strong> Shadow reúne correos de empleados de fuentes públicas y prueba poco a poco las contraseñas descifradas en todos los sistemas, sin activar los bloqueos (password spraying).",
+    "cy.how.4": "<strong>Cómo nos protegemos:</strong> La sesión terminó con defensas claras para cada fase.",
+    "cy.taught.h": "Lo que se llevaron mis compañeros",
+    "cy.taught.1": "Revisar el dominio del remitente y pasar el cursor sobre los enlaces antes de hacer clic para ver a dónde llevan realmente",
+    "cy.taught.2": "Usar contraseñas largas y aleatorias, porque la longitud vale más que la complejidad, y evitar el nombre de la empresa, el propio nombre o el año actual",
+    "cy.taught.3": "Usar un gestor de contraseñas y una contraseña distinta para cada plataforma, para que una brecha no lo abra todo",
+    "cy.taught.4": "Nunca aprobar una solicitud inesperada de autenticación multifactor (MFA)",
+    "cy.role.h": "Mi rol",
+    "cy.role": "Investigué los métodos de ataque, escribí la historia, diseñé las diapositivas y la presenté a toda la empresa. Para que el riesgo se sintiera real, hice una demostración en vivo, controlada y autorizada, de cómo una página de inicio de sesión falsa puede capturar una contraseña, y mostré cómo se descifran contraseñas débiles con John the Ripper y una lista de palabras personalizada, convirtiendo cada paso en una defensa práctica.",
+    "cy.tools.h": "Herramientas y habilidades",
+    "cy.tools": "John the Ripper · Python · simulación de phishing · capacitación en concienciación",
+    "projs.cy.p": "Una contraseña robada, de un correo falso a una brecha total, con una demo interactiva del ataque.",
+    "cy.try.h": "Pruébalo: ¿qué tan rápido se descifra?",
+    "cy.try.p": "Elige una contraseña y ejecuta un intento de descifrado simulado. (Solo concienciación: nada se cifra ni se descifra de verdad.)",
+    "cy.try.idle": "$ elige una contraseña arriba y pulsa Ejecutar",
+    "cy.try.run": "Ejecutar intento",
+    "cy.sub": "Cómo una contraseña robada se convierte en una brecha de toda la empresa. Una página falsa de Microsoft llega a los empleados → se capturan las credenciales → se descifran los hashes → se desbloquean otras plataformas.",
+    "cy.m1": "<strong>Robar</strong>: un correo falso de Microsoft te lleva a un inicio de sesión imitación. Escribes tu contraseña. Ya no es tuya.",
+    "cy.m2": "<strong>Descifrar</strong>: las contraseñas débiles caen en segundos. Basta un nombre, una palabra o el año.",
+    "cy.m3": "<strong>Propagar</strong>: esa única contraseña, probada en silencio en el correo, Square y todas las demás cuentas.",
+    "cy.def.h": "Protégete",
+    "cy.d1": "Revisa el remitente y pasa el cursor sobre los enlaces antes de hacer clic",
+    "cy.d2": "Usa contraseñas largas y aleatorias: la longitud gana a la complejidad",
+    "cy.d3": "Una contraseña distinta para cada cuenta",
+    "cy.d4": "Nunca apruebes una solicitud de MFA que no iniciaste tú",
+    "cy.tools.lbl": "Herramientas",
+    "cy.sim.badge": "SIMULACIÓN",
+    "cy.sim.note": "El inicio de sesión es falso. Nada de lo que ves es real, se escribe ni se guarda.",
+    "cy.sim.cap1": "Paso 1 · Eres el empleado. Un correo falso te trajo aquí. Pulsa Iniciar sesión.",
+    "cy.sim.signin": "Iniciar sesión",
+    "cy.sim.cap2": "Paso 2 · Ahora eres el atacante. Todo lo que escribieron aparece al instante en tu hoja.",
+    "cy.sim.crack": "Descifrar la contraseña →",
+    "cy.sim.cap3": "Paso 3 · Una contraseña descifrada se vuelve una llave maestra para los demás accesos.",
+    "cy.sim.run": "Ejecutar comando",
+    "cy.sim.restart": "↺ Empezar de nuevo",
+    "cy.sim.hint": "Escribe el nombre del archivo y pulsa Enter ↵",
+    "cy.sim.flash": "¡Te atraparon! Acaban de robar tu contraseña.",
+    "cy.sim.cue": "👆 Pulsa Iniciar sesión"
   },
 
   it: {
@@ -105,7 +161,7 @@ const translations = {
     "nav.experience": "Esperienza",
     "nav.contact": "Contatti",
     "nav.resume": "Curriculum",
-    "nav.project": "Progetto",
+    "nav.project": "Progetti",
 
     "home.hi": "Ciao, sono Haley.",
     "home.cta": "Contattami",
@@ -122,7 +178,7 @@ const translations = {
     "skill.lang": "<strong>Linguaggi:</strong> Python (base), SQL, HTML, CSS",
     "skill.tools": "<strong>Strumenti:</strong> n8n, Tableau, GitHub, MySQL, Google Analytics",
     "skill.systems": "<strong>Sistemi:</strong> Windows, Linux, macOS, Azure Cloud, sicurezza di rete",
-    "skill.certs": "<strong>Certificazioni:</strong> AWS Cloud Practitioner, SAFe Scrum Master, CSM, Network+ (in attesa)",
+    "skill.certs": "<strong>Certificazioni:</strong> AWS Cloud Practitioner, SAFe Scrum Master, Network+ (in attesa)",
     "exp.ford": "<strong>Stagista Analytics/Marketing</strong>, Ford Gum (2025 – oggi)",
     "exp.lsu": "<strong>IT Operations Analyst</strong>, Louisiana State University (2024 – oggi)",
     "exp.wet": "<strong>Stagista Digital Marketing/Tecnologia</strong>, Wet Sounds (estate 2024)",
@@ -130,7 +186,7 @@ const translations = {
     "res.title": "Curriculum",
     "res.education": "Istruzione",
     "res.degree": "Laurea (Bachelor of Science) in Management Information Systems, dicembre 2026",
-    "res.certs": "<strong>Certificazioni:</strong> AWS Cloud Practitioner, SAFe Scrum Master, CSM, Network+ (in attesa)",
+    "res.certs": "<strong>Certificazioni:</strong> AWS Cloud Practitioner, SAFe Scrum Master, Network+ (in attesa)",
     "res.orgs": "<strong>Associazioni:</strong> Association of IT Professionals (AITP), Security Society, LSU Mentor Program",
     "res.experience": "Esperienza",
     "res.ford.h": "Stagista Analytics/Marketing, Ford Gum",
@@ -186,9 +242,65 @@ const translations = {
     "res.p1.2": "Ho creato un controllo di affidabilità al 95% che invia in automatico le risposte solide e manda le altre a un membro del team per la revisione",
     "res.p1.link": "Guarda come funziona nella mia <a href=\"project.html\">pagina del progetto</a>.",
     "res.p2.h": "Presentazione sulla sicurezza informatica",
-    "res.p2.t": "John the Ripper · Python · Simulazione di phishing",
+    "res.p2.t": "<span>John the Ripper</span><span>Python</span><span>Simulazione di phishing</span>",
     "res.p2.1": "Ho progettato e presentato a tutta l'azienda una dimostrazione dal vivo di furto di credenziali, con un kit di phishing, una pagina di autenticazione Microsoft clonata e un listener Python per la cattura delle credenziali",
-    "res.p2.2": "Ho craccato hash di password MD5 con John the Ripper e una wordlist personalizzata generata con l'IA, e ho presentato la metodologia di intercettazione dell'MFA e i concetti di phishing-proxy in tempo reale a un pubblico non tecnico"
+    "res.p2.2": "Ho craccato hash di password MD5 con John the Ripper e una wordlist personalizzata generata con l'IA, e ho presentato la metodologia di intercettazione dell'MFA e i concetti di phishing-proxy in tempo reale a un pubblico non tecnico",
+    "title.projects": "Haley Johnson | Progetti",
+    "projs.title": "Progetti",
+    "projs.ai": "Automazione con IA",
+    "projs.ai.p": "Un flusso di lavoro in n8n che legge le email dei clienti, cerca gli ordini e scrive le risposte con Claude.",
+    "projs.view": "Vedi il progetto →",
+    "projs.de": "Data engineering",
+    "projs.cy": "Sicurezza informatica",
+    "projs.soon": "Prossimamente",
+    "title.cyber": "Haley Johnson | Sensibilizzazione sulla sicurezza",
+    "cy.title": "Il manuale di un hacker",
+    "cy.intro": "“Dentro il manuale di un hacker: come una password rubata diventa una violazione”, una sessione di sensibilizzazione che ho creato e presentato a tutta l’azienda durante il mio tirocinio da Ford Gum.",
+    "cy.problem.h": "Il problema",
+    "cy.problem": "La maggior parte delle violazioni non inizia con un attacco sofisticato, ma con una persona che clicca su un’email convincente. Il nostro team usava ogni giorno strumenti condivisi come email, Square e Google Analytics, e quasi nessuno aveva un profilo tecnico, quindi consigli come “usa password sicure” venivano facilmente ignorati. Volevo mostrare, non solo spiegare, come una sola password rubata possa trasformarsi in una violazione di tutta l’azienda.",
+    "cy.look.h": "Uno sguardo alla presentazione",
+    "cy.look": "Per coinvolgere un pubblico non tecnico, ho raccontato la storia attraverso un attaccante immaginario chiamato “Shadow”, seguendo il suo attacco in tre fasi, e ho chiuso con passi semplici che tutti potevano mettere in pratica quel giorno stesso.",
+    "cy.how.h": "Come si sviluppa la storia",
+    "cy.how.1": "<strong>Fase 1 – L’email:</strong> Shadow invia un falso avviso di “accesso insolito” che sembra di Microsoft. Un dipendente si allarma, inserisce la password su una pagina imitazione e non si accorge mai del furto (furto di credenziali).",
+    "cy.how.2": "<strong>Fase 2 – Craccato:</strong> Con un solo account, Shadow trova gli hash delle password salvati. Poiché le persone scelgono password simili, indovinare e confrontare trasforma stringhe illeggibili in password reali in pochi secondi (cracking degli hash).",
+    "cy.how.3": "<strong>Fase 3 – L’impatto duraturo:</strong> Shadow raccoglie le email dei dipendenti da fonti pubbliche e prova lentamente le password craccate su tutti i sistemi, senza far scattare i blocchi (password spraying).",
+    "cy.how.4": "<strong>Come ci proteggiamo:</strong> La sessione si è chiusa con difese chiare per ogni fase.",
+    "cy.taught.h": "Cosa hanno imparato i colleghi",
+    "cy.taught.1": "Controllare il dominio del mittente e passare il mouse sui link prima di cliccare per vedere dove portano davvero",
+    "cy.taught.2": "Usare password lunghe e casuali, perché la lunghezza conta più della complessità, evitando il nome dell’azienda, il proprio nome o l’anno in corso",
+    "cy.taught.3": "Usare un password manager e una password diversa per ogni piattaforma, così una violazione non apre tutto",
+    "cy.taught.4": "Non approvare mai una richiesta inattesa di autenticazione a più fattori (MFA)",
+    "cy.role.h": "Il mio ruolo",
+    "cy.role": "Ho studiato i metodi di attacco, scritto la storia, progettato le slide e presentato a tutta l’azienda. Per rendere il rischio concreto, ho svolto una dimostrazione dal vivo, controllata e autorizzata, di come una falsa pagina di accesso possa catturare una password, e ho mostrato come le password deboli si possano craccare con John the Ripper e una wordlist personalizzata, trasformando ogni passaggio in una difesa pratica.",
+    "cy.tools.h": "Strumenti e competenze",
+    "cy.tools": "John the Ripper · Python · simulazione di phishing · formazione sulla sicurezza",
+    "projs.cy.p": "Una password rubata, da un'email falsa a una violazione totale, con una demo interattiva dell'attacco.",
+    "cy.try.h": "Provalo: quanto in fretta si cracca?",
+    "cy.try.p": "Scegli una password ed esegui un tentativo di cracking simulato. (Solo sensibilizzazione: nulla viene davvero hashato o craccato.)",
+    "cy.try.idle": "$ scegli una password sopra e premi Esegui",
+    "cy.try.run": "Esegui tentativo",
+    "cy.sub": "Come una password rubata diventa una violazione di tutta l'azienda. Una falsa pagina Microsoft arriva ai dipendenti → credenziali catturate → hash craccati → altre piattaforme sbloccate.",
+    "cy.m1": "<strong>Rubare</strong>: una falsa email di Microsoft ti porta a un login imitazione. Scrivi la password. È persa.",
+    "cy.m2": "<strong>Craccare</strong>: le password deboli cadono in pochi secondi. Basta un nome, una parola o l'anno.",
+    "cy.m3": "<strong>Diffondere</strong>: quella singola password, provata in silenzio su email, Square e ogni altro account.",
+    "cy.def.h": "Proteggiti",
+    "cy.d1": "Controlla il mittente e passa il mouse sui link prima di cliccare",
+    "cy.d2": "Usa password lunghe e casuali: la lunghezza batte la complessità",
+    "cy.d3": "Una password diversa per ogni account",
+    "cy.d4": "Non approvare mai una richiesta MFA che non hai avviato tu",
+    "cy.tools.lbl": "Strumenti",
+    "cy.sim.badge": "SIMULAZIONE",
+    "cy.sim.note": "Il login è finto. Nulla di ciò che vedi è reale, inserito o salvato.",
+    "cy.sim.cap1": "Passo 1 · Sei il dipendente. Un'email falsa ti ha portato qui. Premi Accedi.",
+    "cy.sim.signin": "Accedi",
+    "cy.sim.cap2": "Passo 2 · Ora sei l'attaccante. Tutto ciò che hanno scritto finisce subito nel tuo foglio.",
+    "cy.sim.crack": "Cracca la password →",
+    "cy.sim.cap3": "Passo 3 · Una password craccata diventa una chiave universale per ogni altro accesso.",
+    "cy.sim.run": "Esegui comando",
+    "cy.sim.restart": "↺ Ricomincia",
+    "cy.sim.hint": "Scrivi il nome del file e premi Invio ↵",
+    "cy.sim.flash": "Fregato! La tua password è appena stata rubata.",
+    "cy.sim.cue": "👆 Premi Accedi"
   }
 };
 
@@ -338,8 +450,7 @@ if (contactButton) {
 
 // Click the project screenshot to see it bigger; click again or press Esc to close
 (function () {
-  const trigger = document.querySelector(".window-image");
-  if (!trigger) return;
+  document.querySelectorAll(".window-image").forEach(function (trigger) {
   trigger.addEventListener("click", function () {
     const box = document.createElement("div");
     box.className = "lightbox";
@@ -352,6 +463,7 @@ if (contactButton) {
     function onKey(e) { if (e.key === "Escape") close(); }
     box.addEventListener("click", close);
     document.addEventListener("keydown", onKey);
+  });
   });
 })();
 
@@ -532,5 +644,137 @@ if (contactButton) {
     if (e.target.closest && e.target.closest(".lang-options button")) setTimeout(reset, 0);
   });
 
+  reset();
+})();
+
+// Cybersecurity: 3-step "walk the attack" simulation (educational reenactment — all data fake, nothing captured)
+(function () {
+  var sim = document.querySelector(".cy-sim");
+  if (!sim) return;
+  var steps = sim.querySelectorAll(".sim-step");
+  var cap = sim.querySelector(".sim-cap");
+  var dots = sim.querySelectorAll(".sim-dots i");
+  var restart = sim.querySelector(".sim-restart");
+  var flBtn = sim.querySelector(".fl-btn");
+  var flEmail = sim.querySelectorAll(".fl-in")[0];
+  var flPw = sim.querySelectorAll(".fl-in")[1];
+  var crackBtn = sim.querySelector(".sim-crack");
+  var flash = sim.querySelector(".sim-flash");
+  var term = sim.querySelector(".term-out");
+  var termForm = sim.querySelector(".term-live");
+  var termIn = sim.querySelector(".term-in");
+  var termCaret = sim.querySelector(".term-caret");
+  var boom = sim.querySelector(".crack-boom");
+  var COMBOS = ["Summer2026","summer2026!","Summer2027","S*mmer2026","Summer26!","Summ3r2026!"];
+  var timers = [];
+  var CAP = { en:["Step 1 · You're the employee. A fake email sent you here. Press Sign in — it autofills your username and password.","Step 2 · Now you're the attacker. The stolen login lands in your sheet — the password is scrambled into a hash.","Step 3 · One cracked password becomes a master key for every other login."],
+              es:["Paso 1 · Eres el empleado. Un correo falso te trajo aquí. Pulsa Iniciar sesión — rellena solo tu usuario y contraseña.","Paso 2 · Ahora eres el atacante. El acceso robado aparece en tu hoja — la contraseña está convertida en un hash.","Paso 3 · Una contraseña descifrada se vuelve una llave maestra para los demás accesos."],
+              it:["Passo 1 · Sei il dipendente. Un'email falsa ti ha portato qui. Premi Accedi — compila da solo utente e password.","Passo 2 · Ora sei l'attaccante. L'accesso rubato finisce nel tuo foglio — la password è trasformata in un hash.","Passo 3 · Una password craccata diventa una chiave universale per ogni altro accesso."] };
+  function lang(){ return CAP[document.documentElement.lang] ? document.documentElement.lang : "en"; }
+  function clear(){ timers.forEach(clearTimeout); timers=[]; }
+
+  function show(n){
+    steps.forEach(function(s){ s.hidden = (+s.dataset.step !== n); });
+    dots.forEach(function(d,i){ d.className = i < n ? "on" : ""; });
+    cap.textContent = CAP[lang()][n-1];
+    restart.hidden = (n === 1);
+  }
+
+  function typeInto(el, val, done){
+    var i=0; el.value="";
+    (function tick(){
+      if(i<=val.length){ el.value = val.slice(0,i); i++; timers.push(setTimeout(tick,45)); }
+      else if(done) done();
+    })();
+  }
+
+  function reset(){
+    clear();
+    flEmail.value=""; flPw.value=""; flBtn.disabled=false;
+    term.textContent="";
+    if (flash){ flash.hidden=true; flash.classList.remove("on"); }
+    if (termIn){ termIn.value=""; termIn.readOnly=false; }
+    if (termCaret) termCaret.hidden=false;
+    if (boom){ boom.hidden=true; boom.innerHTML=""; }
+    show(1);
+  }
+
+  flBtn.addEventListener("click", function(){
+    flBtn.disabled=true;
+    typeInto(flEmail, "h.john@hireme.com", function(){
+      typeInto(flPw, "Summer2026!", function(){
+        // Obvious "you got hacked" flash, then reveal the attacker's sheet
+        timers.push(setTimeout(function(){
+          if (flash){ flash.hidden=false; void flash.offsetWidth; flash.classList.add("on"); }
+          timers.push(setTimeout(function(){
+            if (flash){ flash.classList.remove("on"); flash.hidden=true; }
+            show(2);
+          }, 1500));
+        }, 400));
+      });
+    });
+  });
+
+  if (crackBtn) crackBtn.addEventListener("click", function(){
+    show(3);
+    if (termIn) timers.push(setTimeout(function(){ try { termIn.focus(); } catch(e){} }, 80));
+  });
+
+  function burstCombos(){
+    if (!boom) return;
+    boom.innerHTML = "";
+    COMBOS.forEach(function(c){
+      var s = document.createElement("span");
+      s.className = "combo"; s.textContent = c;
+      s.style.animationDelay = (Math.random()*0.35).toFixed(2) + "s";
+      boom.appendChild(s);
+    });
+    boom.hidden = false;
+  }
+
+  function runCrack(){
+    if (!termIn || termIn.readOnly) return;
+    clear();
+    termIn.readOnly = true;
+    if (termCaret) termCaret.hidden = true;
+    var lines=[
+      "Loaded 1 hash (raw-MD5):",
+      "  e56f3bb5392369b6468e744ab1da078b",
+      "  trying  password1",
+      "  trying  Welcome1",
+      "  trying  Summer2025",
+      '  [+] CRACKED:  "Summer2026!"   (3s)',
+      "",
+      "$ generating password variations for other logins…"
+    ];
+    var out=[], i=0;
+    (function tick(){
+      if(i<lines.length){
+        var warn = lines[i].indexOf("[+]")>-1;
+        out.push("<span"+(warn?' class="warn"':"")+">"+lines[i].replace(/</g,"&lt;")+"</span>");
+        term.innerHTML = out.join("\n"); i++;
+        timers.push(setTimeout(tick, 280));
+      } else {
+        // BOOM — the whole grid of guesses pops up at once
+        timers.push(setTimeout(function(){
+          burstCombos();
+          timers.push(setTimeout(function(){
+            var note = document.createElement("p");
+            note.className = "boom-note";
+            note.textContent = "One password → keys to email, bank, and social media.";
+            boom.appendChild(note);
+          }, 700));
+        }, 250));
+      }
+    })();
+  }
+
+  if (termForm) termForm.addEventListener("submit", function(e){ e.preventDefault(); runCrack(); });
+  if (termIn) termIn.addEventListener("keydown", function(e){ if (e.key === "Enter"){ e.preventDefault(); runCrack(); } });
+
+  restart.addEventListener("click", reset);
+  document.querySelectorAll("[data-set-lang], .lang-options button").forEach(function(b){
+    b.addEventListener("click", function(){ setTimeout(function(){ cap.textContent = CAP[lang()][[].indexOf.call(steps, [].find.call(steps,function(s){return !s.hidden;}))]; },0); });
+  });
   reset();
 })();

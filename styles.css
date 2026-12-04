@@ -640,3 +640,384 @@ html { scroll-behavior: smooth; }
   .site-header { flex-wrap: wrap; }
   .lang-switch { margin-left: 0; }
 }
+
+/* Resume page: PDF-style layout with pink lines and a little sparkle */
+.resume-head {
+  text-align: center;
+  padding-top: 1.25rem;
+  margin-bottom: 1.75rem;
+  border-top: 4px double var(--berry);
+}
+
+.resume-eyebrow {
+  margin: 0.9rem 0 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #d4699a;
+}
+
+.resume-name {
+  margin: 1rem 0 0.25rem;
+  font-size: 2.8rem;
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+  color: var(--berry);
+}
+
+.resume-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.resume-contact .dia { color: #e57aa5; font-size: 0.7rem; }
+
+.resume-page .rs { margin-bottom: 1.9rem; }
+
+.resume-page .rs-title {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0 0 1rem;
+  font-size: 1.3rem;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  color: var(--berry);
+}
+
+.resume-page .rs-title::before,
+.resume-page .rs-title::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, var(--rose) 15%, #e57aa5);
+}
+
+.resume-page .rs-title::after {
+  background: linear-gradient(90deg, #e57aa5, var(--rose) 85%, transparent);
+}
+
+.resume-page .rs p { margin: 0.35rem 0; }
+
+.job-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.2rem 1rem;
+  margin-top: 1.2rem;
+}
+
+.job-row h3,
+.resume-page .proj-title {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--plum);
+  font-family: 'Lato', Arial, sans-serif;
+  font-weight: 900;
+}
+
+.job-date {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--berry);
+  white-space: nowrap;
+}
+
+.resume-page .proj-title { margin-top: 1.2rem; }
+
+/* Sparkle bullets */
+.resume-page ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0.5rem 0 0;
+}
+
+.resume-page ul li {
+  position: relative;
+  padding-left: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.resume-page ul li::before {
+  content: "✦";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.05em;
+  font-size: 0.8rem;
+  color: #e57aa5;
+}
+
+/* Project tool tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.4rem 0 0.2rem !important;
+}
+
+.tags span {
+  background: var(--petal);
+  color: var(--berry);
+  border: 1px solid var(--rose);
+  border-radius: 999px;
+  padding: 0.12rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+@media (max-width: 799px) {
+  .resume-name { font-size: 2.1rem; }
+  .job-date { white-space: normal; }
+}
+
+/* Project tools: plain bold text with dots between */
+.tags { gap: 0 !important; }
+
+.tags span {
+  background: none;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--plum);
+}
+
+.tags span:not(:last-child)::after {
+  content: "·";
+  margin: 0 0.5rem;
+  font-weight: 700;
+}
+
+/* Projects list page */
+.projects-page h1 { margin-top: 0; }
+
+.proj-card {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 1.75rem;
+  align-items: center;
+  padding: 1.5rem 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.proj-card + .proj-card { border-top: 2px solid var(--rose); }
+.projects-page h1 + .proj-card { padding-top: 0.5rem; }
+
+.proj-num {
+  margin: 0;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-size: 1rem;
+  color: #e57aa5;
+  letter-spacing: 0.1em;
+}
+
+.proj-card h2 { margin: 0.1rem 0 0.5rem; font-size: 1.8rem; }
+
+.proj-blurb { margin: 0 0 0.75rem; }
+
+.proj-link { font-weight: 900; color: var(--berry); }
+
+a.proj-card .proj-preview img { display: block; width: 100%; transition: transform 0.4s ease; }
+a.proj-card:hover .proj-preview img { transform: scale(1.03); }
+a.proj-card:hover .proj-link { text-decoration: underline; }
+
+.proj-preview { margin: 0; }
+
+.proj-card.soon { cursor: default; }
+.proj-card.soon h2 { color: #c98aa8; }
+
+.proj-soon {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c98aa8;
+}
+
+.proj-placeholder {
+  aspect-ratio: 16 / 7;
+  border: 2px dashed var(--rose);
+  border-radius: 16px;
+  background: var(--blush);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: var(--rose);
+}
+
+@media (max-width: 700px) {
+  .proj-card { grid-template-columns: 1fr; gap: 1rem; }
+}
+
+/* Cybersecurity "how fast could it crack" terminal demo */
+.cy-picks { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+.cy-picks button {
+  background: var(--petal); color: var(--berry);
+  border: 2px solid var(--rose); border-radius: 999px;
+  padding: 0.45rem 1rem; font: 700 0.9rem 'Lato', Arial, sans-serif; cursor: pointer;
+}
+.cy-picks button:hover, .cy-picks button.picked { background: var(--berry); color: #fff; border-color: var(--berry); }
+.cy-term {
+  border: 2px solid var(--rose); border-radius: 14px; overflow: hidden;
+  background: #0d1510; margin-top: 0.5rem;
+}
+.cy-term-bar { display: flex; gap: 6px; padding: 0.55rem 0.9rem; background: #16241a; }
+.cy-term-bar span { width: 11px; height: 11px; border-radius: 50%; background: #2f7d4e; }
+.cy-term-bar span:nth-child(2) { background: #3fae6a; }
+.cy-term-bar span:nth-child(3) { background: #7be3a0; }
+.cy-term-body {
+  margin: 0; padding: 1rem 1.1rem; min-height: 7.5rem;
+  font-family: ui-monospace, "Cascadia Code", "Consolas", monospace;
+  font-size: 0.9rem; line-height: 1.5; color: #7be3a0;
+  white-space: pre-wrap; word-break: break-word;
+}
+.cy-term-body .ok { color: #7be3a0; }
+.cy-term-body .warn { color: #ff6b6b; }
+.cy-term-body .dim { color: #4f8f67; }
+.cy-run {
+  margin-top: 0.9rem; background: var(--berry); color: #fff; border: none;
+  border-radius: 999px; padding: 0.55rem 1.3rem; font: 700 0.9rem 'Lato', Arial, sans-serif; cursor: pointer;
+}
+.cy-run:hover { background: var(--berry-dark); }
+.cy-run:disabled { opacity: 0.5; cursor: default; }
+.cy-verdict { min-height: 1.6em; margin: 0.8rem 0 0; font-weight: 700; }
+.cy-verdict.weak { color: #c0392b; }
+.cy-verdict.strong { color: #1f8a4c; }
+
+/* Cybersecurity page: minimal, interaction-forward */
+.cyber-page h1 { margin-top: 0; }
+.cy-sub { font-size: 1.1rem; color: var(--plum); margin: 0 0 1.5rem; }
+.cy-hero { margin: 0 0 1.75rem; }
+.cy-moves { list-style: none; padding: 0; margin: 0 0 2.25rem; display: grid; gap: 0.6rem; }
+.cy-moves li { display: flex; align-items: center; gap: 0.9rem; background: var(--petal); border-radius: 14px; padding: 0.85rem 1.1rem; }
+.cy-move-n { flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--berry); color: #fff; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+.cy-moves p { margin: 0; }
+.cy-def { margin-top: 2.25rem; }
+.cy-def-list { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.55rem; }
+.cy-def-list li { position: relative; padding-left: 1.9rem; }
+.cy-def-list li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 1.4rem; height: 1.4rem; border-radius: 50%; background: var(--petal); color: var(--berry); font-weight: 900; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; }
+.cy-tools { margin-top: 2rem; font-size: 0.9rem; color: var(--berry); }
+
+/* Cybersecurity attack simulation */
+.cy-sim { margin: 0.5rem 0 2rem; }
+.sim-stage {
+  position: relative;
+  border: 2px solid var(--rose);
+  border-radius: 16px;
+  background: var(--blush);
+  padding: 2.25rem 1.25rem 1.75rem;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sim-badge {
+  position: absolute; top: 0.7rem; right: 0.9rem;
+  font-size: 0.7rem; font-weight: 900; letter-spacing: 0.2em;
+  color: var(--berry); background: #fff;
+  border: 1.5px solid var(--rose); border-radius: 999px; padding: 0.2rem 0.7rem;
+}
+.sim-step { width: 100%; max-width: 420px; }
+
+/* fake login */
+.fake-login { background: #fff; border: 1px solid #e3e3e3; border-radius: 6px; box-shadow: 0 2px 14px rgba(0,0,0,.08); padding: 2rem 1.75rem; margin: 0 auto; max-width: 360px; }
+.fl-logo { display: flex; align-items: center; gap: 2px; margin-bottom: 1.25rem; }
+.fl-logo i { width: 9px; height: 9px; }
+.fl-logo i:nth-child(1){ background:#f25022; } .fl-logo i:nth-child(2){ background:#7fba00; }
+.fl-logo i:nth-child(3){ background:#00a4ef; } .fl-logo i:nth-child(4){ background:#ffb900; margin-right:6px; }
+.fl-logo b { font-family: Arial, sans-serif; font-weight: 600; color: #5e5e5e; font-size: 1.05rem; }
+.fl-h { margin: 0 0 1rem; font-family: Arial, sans-serif; font-size: 1.4rem; color: #1b1b1b; font-weight: 600; }
+.fl-in { width: 100%; box-sizing: border-box; border: none; border-bottom: 1px solid #666; padding: 0.5rem 0.1rem; margin-bottom: 1rem; font-size: 1rem; background: none; color: #1b1b1b; cursor: default; pointer-events: none; }
+.fl-in:focus { outline: none; }
+.fl-actions { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.25rem; }
+.fl-cue { font: 700 0.85rem 'Lato', Arial, sans-serif; color: #c2185b; animation: cue-nudge 1.1s ease-in-out infinite; }
+@keyframes cue-nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+.fl-btn { background: #0067b8; color: #fff; border: none; padding: 0.5rem 1.6rem; font-size: 0.95rem; font-family: Arial, sans-serif; cursor: pointer; border-radius: 2px; animation: fl-pulse 1.6s ease-in-out infinite; }
+.fl-btn:hover { background: #005aa3; }
+.fl-btn:disabled { opacity: .7; cursor: default; animation: none; }
+@keyframes fl-pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(0,103,184,.55); } 70% { box-shadow: 0 0 0 10px rgba(0,103,184,0); } }
+
+/* attacker sheet */
+.sheet { background: #fff; border: 1px solid #cdd6c6; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 14px rgba(0,0,0,.08); }
+.sheet-bar { background: #217346; color: #fff; font-size: 0.8rem; font-weight: 700; padding: 0.4rem 0.8rem; }
+.sheet table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+.sheet th { background: #e8f0e6; text-align: left; padding: 0.55rem 0.75rem; border: 1px solid #cdd9c8; color: #1f3d26; font-weight: 800; }
+.sheet td { padding: 0.6rem 0.75rem; border: 1px solid #dde6d9; color: #15241a; font-weight: 700; font-size: 0.95rem; }
+.sheet-row { background: #fff7cc; animation: sheet-in 0.5s ease both; }
+.sheet-pw { font-weight: 800; color: #c0392b; background: #ffe3e0; font-family: 'Courier New', monospace; font-size: 0.82rem; word-break: break-all; }
+@keyframes sheet-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; } }
+.sim-crack, .sim-run {
+  display: block; margin: 1.1rem auto 0;
+  background: var(--berry); color: #fff; border: none; border-radius: 999px;
+  padding: 0.55rem 1.3rem; font: 700 0.9rem 'Lato', Arial, sans-serif; cursor: pointer;
+}
+.sim-crack:hover, .sim-run:hover { background: var(--berry-dark); }
+.sim-run:disabled { opacity: .6; cursor: default; }
+
+.sim-cap { margin: 1.1rem 0 0; font-weight: 700; color: var(--plum); text-align: center; }
+.sim-foot { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 0.9rem; }
+.sim-dots { display: inline-flex; gap: 0.4rem; }
+.sim-dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--rose); }
+.sim-dots i.on { background: var(--berry); }
+.sim-restart { background: none; border: none; color: var(--berry); font-weight: 700; cursor: pointer; font-size: 0.9rem; }
+.sim-note { margin: 0.6rem 0 0; text-align: center; font-size: 0.82rem; color: var(--berry); opacity: 0.8; }
+
+/* terminal type-to-run */
+.cy-term-body { padding: 1.1rem 1.1rem 1.2rem; min-height: 4.5rem; display: flex; flex-direction: column; justify-content: flex-start; align-items: stretch; }
+.term-live { display: flex; align-items: center; flex-wrap: wrap; margin: 0; font: 0.95rem/1.5 'Courier New', monospace; }
+.term-prompt { color: #7CFC98; white-space: pre; }
+.term-in {
+  flex: 1 1 120px; min-width: 90px;
+  background: none; border: none; outline: none;
+  color: #fff; font: inherit; caret-color: #7CFC98; padding: 0;
+}
+.term-in::placeholder { color: #4c7a58; }
+.term-in:read-only { color: #7CFC98; }
+.term-caret { color: #7CFC98; animation: term-blink 1s steps(1) infinite; margin-left: -2px; }
+@keyframes term-blink { 50% { opacity: 0; } }
+.term-out { margin: 0; white-space: pre-wrap; }
+.term-out:empty { display: none; }
+.term-hint { text-align: center; margin: 0.9rem 0 0; font-size: 0.85rem; color: var(--berry); font-weight: 700; }
+
+.term-out { margin-top: 0.4rem; }
+
+/* "Gotcha" flash between step 1 and step 2 */
+.sim-flash[hidden] { display: none; }
+.sim-flash {
+  position: absolute; inset: 0; z-index: 5;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.8rem;
+  background: radial-gradient(circle at 50% 40%, #3a0010, #0b0004 80%);
+  border-radius: 14px; text-align: center; padding: 1rem;
+}
+.sim-flash.on { animation: flash-in 0.25s ease both; }
+.flash-face { font-size: 4.5rem; line-height: 1; animation: flash-pop 0.5s ease both; }
+.flash-msg { margin: 0; color: #ff5a5a; font-weight: 900; font-size: 1.15rem; letter-spacing: 0.01em; }
+@keyframes flash-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes flash-pop {
+  0% { transform: scale(0.3) rotate(-12deg); opacity: 0; }
+  60% { transform: scale(1.25) rotate(6deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0); }
+}
+
+/* BOOM — password-variation grid */
+.crack-boom[hidden] { display: none; }
+.crack-boom { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.4rem; margin-top: 0.9rem; }
+.combo {
+  background: #17351f; color: #7CFC98; border: 1px solid #2f6b3f; border-radius: 4px;
+  padding: 0.32rem 0.4rem; font: 0.8rem 'Courier New', monospace; text-align: center;
+  animation: combo-pop 0.3s cubic-bezier(.2,1.3,.4,1) both;
+}
+@keyframes combo-pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+.boom-note { grid-column: 1 / -1; margin: 0.6rem 0 0; color: #ff6b6b; font: 800 0.92rem 'Lato', Arial, sans-serif; text-align: center; }
