@@ -1034,3 +1034,6 @@ a.proj-card:hover .proj-link { text-decoration: underline; }
 
 /* award banner on project card */
 .proj-badge { display: inline-block; margin: 0.15rem 0 0.6rem; padding: 0.22rem 0.75rem; font: 700 0.8rem 'Lato', Arial, sans-serif; color: var(--berry); background: var(--blush); border: 1.5px solid var(--rose); border-radius: 999px; }
+
+.rp-top-cta { margin: 0.2rem 0 1.1rem; }
+.rp-top-cta .contact-cta { display: inline-block; }
