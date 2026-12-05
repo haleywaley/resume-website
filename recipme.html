@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.recipme">Haley Johnson | RecipME</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Haley Johnson</a>
+    <nav>
+      <a href="resume.html" data-i18n="nav.resume">Resume</a>
+      <a href="projects.html" data-i18n="nav.project">Projects</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">EN</button>
+      <button type="button" data-set-lang="es">ES</button>
+      <button type="button" data-set-lang="it">IT</button>
+    </div>
+  </header>
+
+  <main class="page-card">
+    <h1 data-i18n="rp.title">RecipME</h1>
+    <p class="web-tag" data-i18n="rp.tag">Web Development &amp; Interactive Design</p>
+    <p class="rp-badge" data-i18n="rp.badge">✦ LSU ISDS 4125 Capstone · 1st place, Demo Day 2026</p>
+    <p data-i18n="rp.intro">RecipME is a personal recipe notebook for home cooks. I built it with my team for our LSU capstone, and it won first place at Demo Day.</p>
+
+    <section>
+      <h2 data-i18n="rp.prob.h">The Problem</h2>
+      <p data-i18n="rp.prob">Recipes get lost. A quick idea never makes it out of your head, and the family recipes that matter most sit on fading index cards nobody has backed up. There was no simple place to keep both, especially for someone who isn't techy.</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="rp.sol.h">The Solution</h2>
+      <p data-i18n="rp.sol">RecipME is a personal notebook that keeps your recipes in one place. Snap a photo of a handwritten card and AI turns it into a structured recipe you can edit, jot a quick idea and build it out later, scale the servings, and cook step-by-step. No account needed: you type your name and your notebook is yours.</p>
+    </section>
+
+    <section>
+      <h2 data-i18n="rp.feat.h">What It Does</h2>
+      <ul>
+        <li data-i18n="rp.f1">Scan a handwritten recipe card and let AI fill in the title, ingredients, and steps, then review and edit</li>
+        <li data-i18n="rp.f2">Save quick ideas and turn them into full recipes with ingredients, steps, times, servings, and tags</li>
+        <li data-i18n="rp.f3">Scale servings up or down, with amounts shown as clean fractions</li>
+        <li data-i18n="rp.f4">Cook mode: an ingredient checklist, then one large step at a time with the screen kept awake</li>
+        <li data-i18n="rp.f5">Choose to translate a card or keep its original language</li>
+        <li data-i18n="rp.f6">Type your name for a private notebook, no sign-up and no password</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-i18n="rp.tools.h">Tools &amp; Technologies</h2>
+      <ul class="web-stack">
+        <li data-i18n="rp.t1"><strong>Built with:</strong> HTML, CSS (Tailwind), JavaScript</li>
+        <li data-i18n="rp.t2"><strong>Backend:</strong> Cloudflare Workers API and Cloudflare D1 (SQLite), an 8-table schema</li>
+        <li data-i18n="rp.t3"><strong>AI:</strong> Cloudflare Workers AI, a Llama 4 Scout vision model that reads handwritten cards</li>
+        <li data-i18n="rp.t4"><strong>Deployed on:</strong> Cloudflare, with the code on GitHub</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-i18n="rp.role.h">My Role</h2>
+      <p data-i18n="rp.role">My teammates, Abby Myers, Mackenzie Stevens, and Molly Buras, built the foundation. From there, I added all of the key features, designed how each one looked and worked, and pulled the whole thing together for our first-place Demo Day.</p>
+      <ul>
+        <li data-i18n="rp.r1">Added the AI recipe scanner, wiring Cloudflare Workers AI's vision model into the app so a photo of a handwritten card becomes a structured recipe</li>
+        <li data-i18n="rp.r2">Built the serving-size scaler, cook mode, editable ingredient lines, language choice, and the one-name sign-in</li>
+        <li data-i18n="rp.r3">Designed the look and flow of every feature, plus the bowl-and-whisk logo intro and the "saving your recipe" animation</li>
+        <li data-i18n="rp.r4">Tested on my phone and debugged: fixed a bug where everyone shared one notebook, fraction amounts that saved wrong, and oversized photos</li>
+        <li data-i18n="rp.r5">Set up my own Cloudflare test environment, then shipped the finished changes to GitHub</li>
+      </ul>
+      <p data-i18n="rp.role2">I directed an AI assistant (Claude) to write the code while I made the design and product calls and reviewed every change, so the decisions, the design, and the finished result are mine.</p>
+    </section>
+
+    <div class="web-cta-box">
+      <p data-i18n="rp.cta.meta">Type your name and you'll get your own private recipe notebook for 24 hours.</p>
+      <a href="https://recipme.lsurecipme.workers.dev/" target="_blank" rel="noopener" class="contact-cta" data-i18n="rp.cta">Open RecipME →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

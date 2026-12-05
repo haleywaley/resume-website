@@ -1021,3 +1021,16 @@ a.proj-card:hover .proj-link { text-decoration: underline; }
 }
 @keyframes combo-pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
 .boom-note { grid-column: 1 / -1; margin: 0.6rem 0 0; color: #ff6b6b; font: 800 0.92rem 'Lato', Arial, sans-serif; text-align: center; }
+
+/* website project tagline */
+.web-tag { margin: -0.3rem 0 1.2rem; font: 700 0.95rem 'Lato', Arial, sans-serif; color: var(--berry); letter-spacing: 0.02em; }
+
+/* This Website project — problem/solution + meta CTA */
+.web-stack { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+.web-stack li { margin: 0.3rem 0; }
+.web-cta-box { margin-top: 2rem; padding: 1.5rem 1.6rem; background: var(--blush); border: 1.5px solid var(--rose); border-radius: 16px; text-align: center; }
+.web-cta-box p { margin: 0 0 1.1rem; font-weight: 600; color: var(--plum); }
+.web-cta-box .contact-cta { display: inline-block; }
+
+/* award banner on project card */
+.proj-badge { display: inline-block; margin: 0.15rem 0 0.6rem; padding: 0.22rem 0.75rem; font: 700 0.8rem 'Lato', Arial, sans-serif; color: var(--berry); background: var(--blush); border: 1.5px solid var(--rose); border-radius: 999px; }
