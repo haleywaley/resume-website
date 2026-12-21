@@ -810,9 +810,10 @@ html { scroll-behavior: smooth; }
   display: block;
   margin: 0 0 0.1rem;
   font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 700;
   font-size: 2.7rem;
   line-height: 1;
-  color: rgba(176, 48, 106, 0.2);
+  color: var(--berry);
 }
 
 .proj-card h2 { margin: 0 0 0.5rem; font-size: 1.9rem; }
@@ -863,7 +864,7 @@ a.proj-card:hover .proj-link { text-decoration: underline; }
 
 .proj-card.soon { cursor: default; }
 .proj-card.soon h2 { color: #c98aa8; }
-.proj-card.soon .proj-num { color: rgba(201, 138, 168, 0.35); }
+.proj-card.soon .proj-num { color: #d178a6; }
 
 .proj-soon {
   display: inline-block;
