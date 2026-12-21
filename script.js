@@ -90,7 +90,9 @@ const translations = {
     "tour.overview": "⤢ Vista general",
     "tour.prev": "‹ Anterior",
     "tour.next": "Siguiente ›",
-    "tour.hint": "👆 Haz clic en cualquier nodo numerado para acercarte, o avanza con Anterior / Siguiente.",
+    "tour.hint": "👆 Avanza por el flujo con Anterior / Siguiente.",
+    "tour.warn": "⚠️ Un icono de advertencia en un nodo significa que esa parte aún no está totalmente configurada — sigo construyéndola.",
+    "tour.start": "▶ Iniciar recorrido",
     "proj.how.h": "Cómo funciona",
     "proj.how.1": "<strong>Disparador:</strong> Un disparador de Microsoft Outlook inicia el flujo cada vez que llega un correo nuevo.",
     "proj.how.2": "<strong>Clasificación:</strong> La lógica condicional revisa si el correo trata sobre un pedido o es una pregunta general.",
@@ -336,7 +338,9 @@ const translations = {
     "tour.overview": "⤢ Panoramica",
     "tour.prev": "‹ Precedente",
     "tour.next": "Successivo ›",
-    "tour.hint": "👆 Clicca un nodo numerato per ingrandirlo, o avanza con Precedente / Successivo.",
+    "tour.hint": "👆 Scorri il flusso con Precedente / Successivo.",
+    "tour.warn": "⚠️ Un'icona di avviso su un nodo significa che quella parte non è ancora del tutto configurata — la sto ancora costruendo.",
+    "tour.start": "▶ Avvia il tour",
     "proj.how.h": "Come funziona",
     "proj.how.1": "<strong>Trigger:</strong> Un trigger di Microsoft Outlook avvia il flusso ogni volta che arriva una nuova email.",
     "proj.how.2": "<strong>Smistamento:</strong> La logica condizionale verifica se l'email riguarda un ordine o è una domanda generale.",
@@ -1126,23 +1130,23 @@ if (contactButton) {
 
   function render() {
     var n = NODES[cur], l = lng();
+    cap.classList.toggle("is-hidden", cur === 0);
     elStep.textContent = cur === 0 ? ovLabel() : (cur + " / " + TOTAL);
     elTitle.textContent = n.t[l];
     elText.textContent = n.d[l];
   }
 
   document.querySelector(".tour-prev").addEventListener("click", function () {
-    go(cur === 0 ? TOTAL : cur - 1);
+    go(cur <= 1 ? TOTAL : cur - 1);
   });
   document.querySelector(".tour-next").addEventListener("click", function () {
-    go(cur >= TOTAL ? 0 : cur + 1);
+    go(cur >= TOTAL ? 1 : cur + 1);
   });
-  tour.querySelector(".tour-reset").addEventListener("click", function () { go(0); });
 
   frame.setAttribute("tabindex", "0");
   frame.addEventListener("keydown", function (e) {
-    if (e.key === "ArrowRight") { e.preventDefault(); go(cur >= TOTAL ? 0 : cur + 1); }
-    else if (e.key === "ArrowLeft") { e.preventDefault(); go(cur === 0 ? TOTAL : cur - 1); }
+    if (e.key === "ArrowRight") { e.preventDefault(); go(cur >= TOTAL ? 1 : cur + 1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); go(cur <= 1 ? TOTAL : cur - 1); }
   });
 
   // Re-render captions + re-fit the current node when language or size changes
@@ -1150,8 +1154,14 @@ if (contactButton) {
     document.documentElement, { attributes: true, attributeFilter: ["lang"] });
   var rt;
   window.addEventListener("resize", function () {
-    clearTimeout(rt); rt = setTimeout(function () { go(cur); }, 150);
+    clearTimeout(rt); rt = setTimeout(function () {
+      if (!tour.classList.contains("not-started")) go(cur);
+    }, 150);
   });
 
-  go(0);
+  var startBtn = tour.querySelector(".tour-start");
+  if (startBtn) startBtn.addEventListener("click", function () {
+    tour.classList.remove("not-started");
+    go(1);
+  });
 })();
