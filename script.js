@@ -568,6 +568,7 @@ function showLanguagePopup() {
 const saved = loadLanguage();
 if (saved && labels[saved]) {
   applyLanguage(saved);
+  setTimeout(playWink, 600); // play the wink on every home-page load, not just the first visit
 } else {
   showLanguagePopup();
 }
@@ -576,6 +577,7 @@ document.querySelectorAll("[data-set-lang]").forEach(function (b) {
   b.addEventListener("click", function () {
     saveLanguage(b.dataset.setLang);
     applyLanguage(b.dataset.setLang);
+    playWink(); // replay the wink when a language button is clicked
   });
 });
 
