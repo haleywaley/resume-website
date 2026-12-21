@@ -46,7 +46,8 @@
 
     <section>
       <h2 data-i18n="proj.look.h">A Look Into the Project</h2>
-      <figure class="window tour is-overview" id="flow-tour">
+      <p class="tour-note" data-i18n="tour.warn">⚠️ A warning icon on a node means that part isn't fully set up yet — I'm still building it out.</p>
+      <figure class="window tour" id="flow-tour">
         <div class="window-bar" aria-hidden="true">
           <p>n8n · email-automation</p>
         </div>
@@ -55,7 +56,6 @@
             <img src="n8n-workflow.png" alt="The n8n workflow: an Outlook trigger feeding decision nodes, a Square API order lookup, a Claude prompt node, and a confidence check that either sends the reply or alerts the team">
           </div>
           <div class="tour-ring" aria-hidden="true"></div>
-          <button class="tour-reset" type="button" data-i18n="tour.overview" aria-label="Back to the full view">⤢ Overview</button>
         </div>
       </figure>
       <div class="tour-controls">
@@ -67,8 +67,7 @@
         <h3 class="tour-title"></h3>
         <p class="tour-text"></p>
       </div>
-      <p class="tour-hint" data-i18n="tour.hint">👆 Click any numbered node to zoom in — or step through with Previous / Next.</p>
-      <p data-i18n="proj.look">Every box is a node — a trigger, a decision, an API call, or an action. The tour above follows the exact path an email takes: in through Outlook, checked and looked up against our order system, drafted by Claude, then either sent or handed to a person. The warning icons mark nodes that still need credentials or config as I build it out.</p>
+      <p class="tour-hint" data-i18n="tour.hint">👆 Step through the flow with Previous / Next.</p>
     </section>
 
     <section>
