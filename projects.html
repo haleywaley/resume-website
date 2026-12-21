@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title.projects">Haley Johnson | Projects</title>
+
+  <!-- Link preview (LinkedIn, Slack, texts, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haley Johnson | Projects">
+  <meta property="og:description" content="A few things I've built — AI email automation, a 1st-place web app, and a live cybersecurity demo.">
+  <meta property="og:image" content="https://haleywaley.github.io/resume-website/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://haleywaley.github.io/resume-website/projects.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haley Johnson | Projects">
+  <meta name="twitter:description" content="A few things I've built — AI email automation, a 1st-place web app, and a live cybersecurity demo.">
+  <meta name="twitter:image" content="https://haleywaley.github.io/resume-website/preview.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -27,48 +40,50 @@
 
     <a class="proj-card" href="project.html">
       <div class="proj-text">
-        <p class="proj-num">01</p>
+        <span class="proj-num" aria-hidden="true">01</span>
         <h2 data-i18n="projs.ai">AI Automation</h2>
         <p class="proj-blurb" data-i18n="projs.ai.p">An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude.</p>
+        <ul class="proj-tags"><li>n8n</li><li>Claude</li><li>API Integration</li><li>Docker</li></ul>
         <span class="proj-link" data-i18n="projs.view">View project →</span>
       </div>
-      <figure class="window proj-preview">
-        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><p>n8n · email-automation</p></div>
+      <figure class="proj-shot">
         <img src="n8n-workflow.png" alt="Preview of the n8n email automation workflow">
       </figure>
     </a>
 
-    <a class="proj-card" href="recipme.html">
+    <a class="proj-card reverse" href="recipme.html">
       <div class="proj-text">
-        <p class="proj-num">02</p>
+        <span class="proj-num" aria-hidden="true">02</span>
         <h2 data-i18n="projs.web">RecipME</h2>
         <span class="proj-badge" data-i18n="projs.web.badge">🏆 1st place · LSU Capstone</span>
         <p class="proj-blurb" data-i18n="projs.web.p">An AI recipe notebook: create and store your own recipes, and turn physical ones into digital, all in one place.</p>
+        <ul class="proj-tags"><li>Cloudflare Workers</li><li>AI Vision</li><li>JavaScript</li></ul>
         <span class="proj-link" data-i18n="projs.view">View project →</span>
       </div>
-      <figure class="window proj-preview">
-        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><p>recipme.lsurecipme.workers.dev</p></div>
+      <figure class="proj-shot">
         <img src="recipme-preview.jpg" alt="Preview of the RecipME recipe app">
+        <figcaption>recipme.lsurecipme.workers.dev</figcaption>
       </figure>
     </a>
 
     <a class="proj-card" href="cybersecurity.html">
       <div class="proj-text">
-        <p class="proj-num">03</p>
+        <span class="proj-num" aria-hidden="true">03</span>
         <h2 data-i18n="projs.cy">Cybersecurity</h2>
         <p class="proj-blurb" data-i18n="projs.cy.p">One stolen password, from a fake email to a full breach — with a live crack demo you can run.</p>
+        <ul class="proj-tags"><li>John the Ripper</li><li>Phishing Sim</li><li>Awareness</li></ul>
         <span class="proj-link" data-i18n="projs.view">View project →</span>
       </div>
-      <figure class="window proj-preview">
-        <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span><p>Inside a Hacker's Playbook</p></div>
+      <figure class="proj-shot">
         <img src="cyber-title-slide.jpg" alt="Preview of the cybersecurity awareness presentation title slide">
       </figure>
     </a>
 
     <div class="proj-card soon" aria-disabled="true">
       <div class="proj-text">
-        <p class="proj-num">04</p>
+        <span class="proj-num" aria-hidden="true">04</span>
         <h2 data-i18n="projs.de">Data Engineering</h2>
+        <ul class="proj-tags"><li>Snowflake</li><li>dbt</li><li>Python</li></ul>
         <span class="proj-soon" data-i18n="projs.soon">Coming soon</span>
       </div>
       <div class="proj-placeholder" aria-hidden="true">✦</div>

@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title.cyber">Haley Johnson | Cybersecurity Awareness</title>
+
+  <!-- Link preview (LinkedIn, Slack, texts, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haley Johnson | Inside a Hacker's Playbook">
+  <meta property="og:description" content="A live credential-harvesting demo I built and taught — from a fake Microsoft login to cracked passwords, explained.">
+  <meta property="og:image" content="https://haleywaley.github.io/resume-website/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://haleywaley.github.io/resume-website/cybersecurity.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haley Johnson | Inside a Hacker's Playbook">
+  <meta name="twitter:description" content="A live credential-harvesting demo I built and taught — from a fake Microsoft login to cracked passwords, explained.">
+  <meta name="twitter:image" content="https://haleywaley.github.io/resume-website/preview.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -24,11 +37,12 @@
 
   <main class="page-card cyber-page">
     <h1 data-i18n="cy.title">Inside a Hacker's Playbook</h1>
-    <p class="cy-sub" data-i18n="cy.sub">How one stolen password becomes a company-wide breach. A fake Microsoft login page goes out to employees → credentials captured → password hashes cracked → other platforms unlocked.</p>
+    <p class="cy-sub" data-i18n="cy.sub">During my internship at Ford Gum, I showed different departments across the company exactly how attackers steal credentials — through a safe, hands-on demo I built myself. Using an open-source phishing-simulation tool (microsoftlogin-phishing), I ran a fake Microsoft login, captured the test credentials into an Excel environment I set up, generated a list of common passwords with Claude, and cracked the password-protected files with John the Ripper.</p>
 
-    <p class="cy-recap" data-i18n="cy.recap"><span class="cy-recap-star" aria-hidden="true">✦</span> <span>A quick, interactive <b>recap</b> — a sneak peek of the live awareness session I presented. The full talk went deeper and was the real eye-opener; this is the short, hands-on version you can play with.</span></p>
+    <p class="cy-recap" data-i18n="cy.recap"><span class="cy-recap-star" aria-hidden="true">✦</span> <span>This is a short, interactive <b>recap</b> of that session — walk through it below.</span></p>
+    <a class="cy-demo-cta" href="#sim" data-i18n="cy.demo.cta">Try the live demo ↓</a>
 
-    <section class="cy-sim">
+    <section class="cy-sim" id="sim">
       <div class="sim-stage">
         <span class="sim-badge" data-i18n="cy.sim.badge">SIMULATION</span>
 
@@ -46,7 +60,7 @@
             <input class="fl-in" type="text" value="" readonly tabindex="-1" aria-label="email">
             <input class="fl-in" type="password" value="" readonly tabindex="-1" aria-label="password">
             <div class="fl-actions">
-              <span class="fl-cue" data-i18n="cy.sim.cue">👆 Press Sign in</span>
+              <span class="fl-cue" data-i18n="cy.sim.cue">👉 Press Sign in</span>
               <button type="button" class="fl-btn" data-i18n="cy.sim.signin">Sign in</button>
             </div>
           </div>
@@ -86,17 +100,19 @@
       <p class="sim-note" data-i18n="cy.sim.note">The login is fake. Nothing you see is real, entered, or saved.</p>
     </section>
 
-    <section class="cy-def">
-      <h2 data-i18n="cy.def.h">Protect yourself</h2>
-      <ul class="cy-def-list">
-        <li data-i18n="cy.d1">Check the sender and hover over links before you click</li>
-        <li data-i18n="cy.d2">Use long, random passwords — length beats complexity</li>
-        <li data-i18n="cy.d3">A different password for every account</li>
-        <li data-i18n="cy.d4">Never approve an MFA request you didn't start</li>
-      </ul>
+    <section class="cy-deck">
+      <h2 data-i18n="cy.deck.h">The presentation I gave</h2>
+      <div class="deck-viewer">
+        <button type="button" class="deck-arrow deck-prev" aria-label="Previous slide">&lsaquo;</button>
+        <div class="deck-frame">
+          <img class="deck-slide" src="slides/slide-1.jpg" alt="Presentation slide 1" width="1600" height="900">
+        </div>
+        <button type="button" class="deck-arrow deck-next" aria-label="Next slide">&rsaquo;</button>
+      </div>
+      <p class="deck-counter">1 / 6</p>
     </section>
 
-    <p class="cy-tools"><strong data-i18n="cy.tools.lbl">Tools</strong> · <span data-i18n="cy.tools">John the Ripper · Python · phishing simulation · security awareness training</span></p>
+    <p class="cy-tools"><strong data-i18n="cy.tools.lbl">Tools</strong> · <span data-i18n="cy.tools">microsoftlogin-phishing · John the Ripper · Python · phishing simulation · security awareness training</span></p>
   </main>
 
   <footer>

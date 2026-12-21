@@ -71,8 +71,12 @@ const translations = {
     "res.wet.3": "Analicé datos del sitio web y métricas de interacción de los usuarios, generando conclusiones que mejoraron la tasa de conversión en un 15%",
     "res.wet.4": "Demostré comunicación y liderazgo al presentar nuevas estrategias en reuniones semanales, lo que llevó a 2 mejoras de procesos en toda la empresa",
     "res.skills": "Habilidades",
-    "res.os": "<strong>Sistemas operativos:</strong> Windows, Linux, Unix, macOS",
-    "res.tools": "<strong>Software:</strong> Snowflake, dbt, Excel, Tableau, MySQL, GitHub, n8n, Claude, VS Code",
+    "res.course.h": "Cursos relevantes:",
+    "res.course.1": "<strong>Seguridad de Redes y Riesgo Cibernético</strong> (Kali, Nmap, Metasploit)",
+    "res.course.2": "<strong>Gestión de Datos</strong> (MySQL)",
+    "res.course.3": "<strong>Diseño de Sistemas</strong> (Python, VS Code)",
+    "res.course.4": "<strong>Arquitectura Empresarial</strong> (AWS)",
+    "res.tools": "<strong>Software:</strong> Snowflake, dbt, Excel, Tableau, MySQL, GitHub, n8n, Claude, VS Code, Linux/Unix",
     "res.tech": "<strong>Conocimientos técnicos:</strong> pipelines ETL, diseño de bases de datos, ingeniería de prompts, integración de APIs, dashboards",
     "title.project": "Haley Johnson | Automatización de correo con IA",
     "proj.demo.h": "Pruébalo tú",
@@ -82,7 +86,11 @@ const translations = {
     "proj.problem.h": "El problema",
     "proj.problem": "Parte de mi pasantía de marketing consistía en revisar una bandeja de entrada compartida y responder a mano las mismas preguntas de los clientes, el tipo de trabajo repetitivo de una recepción. El trabajo en sí no me entusiasmaba, pero el problema detrás sí. Así que en lugar de solo hacer la tarea, la convertí en algo que quería construir: un asistente automatizado que lee cada mensaje, entiende lo que necesita el cliente y le responde.",
     "proj.look.h": "Un vistazo al proyecto",
-    "proj.look": "Así se ve el flujo mientras lo construyo. Cada recuadro es un nodo: un disparador, una decisión, una llamada a una API o una acción. Estoy trazando el camino que sigue un correo por el sistema y luego configuro y pruebo cada rama, una por una, antes de conectarla con la siguiente. Los íconos de advertencia marcan los nodos que todavía necesitan credenciales o configuración.",
+    "proj.look": "Cada recuadro es un nodo: un disparador, una decisión, una llamada a una API o una acción. El recorrido de arriba sigue el camino exacto de un correo: entra por Outlook, se revisa y se consulta contra nuestro sistema de pedidos, Claude redacta la respuesta y luego se envía o se pasa a una persona. Los íconos de advertencia marcan los nodos que todavía necesitan credenciales o configuración mientras lo construyo.",
+    "tour.overview": "⤢ Vista general",
+    "tour.prev": "‹ Anterior",
+    "tour.next": "Siguiente ›",
+    "tour.hint": "👆 Haz clic en cualquier nodo numerado para acercarte, o avanza con Anterior / Siguiente.",
     "proj.how.h": "Cómo funciona",
     "proj.how.1": "<strong>Disparador:</strong> Un disparador de Microsoft Outlook inicia el flujo cada vez que llega un correo nuevo.",
     "proj.how.2": "<strong>Clasificación:</strong> La lógica condicional revisa si el correo trata sobre un pedido o es una pregunta general.",
@@ -144,18 +152,20 @@ const translations = {
     "cy.role.h": "Mi rol",
     "cy.role": "Investigué los métodos de ataque, escribí la historia, diseñé las diapositivas y la presenté a toda la empresa. Para que el riesgo se sintiera real, hice una demostración en vivo, controlada y autorizada, de cómo una página de inicio de sesión falsa puede capturar una contraseña, y mostré cómo se descifran contraseñas débiles con John the Ripper y una lista de palabras personalizada, convirtiendo cada paso en una defensa práctica.",
     "cy.tools.h": "Herramientas y habilidades",
-    "cy.tools": "John the Ripper · Python · simulación de phishing · capacitación en concienciación",
+    "cy.tools": "microsoftlogin-phishing · John the Ripper · Python · simulación de phishing · capacitación en concienciación",
     "projs.cy.p": "Una contraseña robada, de un correo falso a una brecha total, con una demo interactiva del ataque.",
     "cy.try.h": "Pruébalo: ¿qué tan rápido se descifra?",
     "cy.try.p": "Elige una contraseña y ejecuta un intento de descifrado simulado. (Solo concienciación: nada se cifra ni se descifra de verdad.)",
     "cy.try.idle": "$ elige una contraseña arriba y pulsa Ejecutar",
     "cy.try.run": "Ejecutar intento",
-    "cy.sub": "Cómo una contraseña robada se convierte en una brecha de toda la empresa. Una página falsa de Microsoft llega a los empleados → se capturan las credenciales → se descifran los hashes → se desbloquean otras plataformas.",
-    "cy.recap": "<span class=\"cy-recap-star\" aria-hidden=\"true\">✦</span> <span>Un <b>resumen</b> rápido e interactivo: un adelanto de la sesión de concientización que presenté en vivo. La charla completa fue más a fondo y fue lo que de verdad abrió los ojos; esta es la versión corta y práctica con la que puedes interactuar.</span>",
+    "cy.sub": "Durante mis prácticas en Ford Gum, mostré a distintos departamentos de la empresa exactamente cómo los atacantes roban credenciales — con una demostración práctica y segura que construí yo misma. Usando una herramienta de simulación de phishing de código abierto (microsoftlogin-phishing), ejecuté un inicio de sesión falso de Microsoft, capturé las credenciales de prueba en un entorno de Excel que configuré, generé una lista de contraseñas comunes con Claude y descifré los archivos protegidos con contraseña usando John the Ripper.",
+    "cy.recap": "<span class=\"cy-recap-star\" aria-hidden=\"true\">✦</span> <span>Este es un <b>resumen</b> corto e interactivo de esa sesión: recórrelo abajo.</span>",
+    "cy.demo.cta": "Prueba la demo en vivo ↓",
     "cy.m1": "<strong>Robar</strong>: un correo falso de Microsoft te lleva a un inicio de sesión imitación. Escribes tu contraseña. Ya no es tuya.",
     "cy.m2": "<strong>Descifrar</strong>: las contraseñas débiles caen en segundos. Basta un nombre, una palabra o el año.",
     "cy.m3": "<strong>Propagar</strong>: esa única contraseña, probada en silencio en el correo, Square y todas las demás cuentas.",
     "cy.def.h": "Protégete",
+    "cy.deck.h": "La presentación que di",
     "cy.d1": "Revisa el remitente y pasa el cursor sobre los enlaces antes de hacer clic",
     "cy.d2": "Usa contraseñas largas y aleatorias: la longitud gana a la complejidad",
     "cy.d3": "Una contraseña distinta para cada cuenta",
@@ -172,7 +182,7 @@ const translations = {
     "cy.sim.restart": "↺ Empezar de nuevo",
     "cy.sim.hint": "Escribe el nombre del archivo y pulsa Enter ↵",
     "cy.sim.flash": "¡Te atraparon! Acaban de robar tu contraseña.",
-    "cy.sim.cue": "👆 Pulsa Iniciar sesión",
+    "cy.sim.cue": "👉 Pulsa Iniciar sesión",
     "title.website": "Haley Johnson | Este sitio web",
     "projs.web": "RecipME",
     "projs.web.p": "Un cuaderno de recetas con IA: crea y guarda tus propias recetas, y convierte las físicas en digitales, todo en un solo lugar.",
@@ -226,7 +236,10 @@ const translations = {
     "rp.role.h": "Mi papel",
     "rp.role": "Mis compañeras, Abby Myers, Mackenzie Stevens y Molly Buras, construyeron la base. A partir de ahí, agregué todas las funciones clave, diseñé cómo se veía y funcionaba cada una, y uní todo para nuestro primer lugar en el Demo Day.",
     "rp.cta.meta": "Escribe tu nombre y obtendrás tu propio cuaderno de recetas privado durante 24 horas.",
-    "rp.cta": "Abrir RecipME →",
+    "rp.cta": "Haz clic aquí para visitar el sitio →",
+    "rp.code": "Ver código",
+    "rp.visit.lead": "¿Quieres probarla tú mismo?",
+    "rp.visit.sub": "Abre la app RecipME en una pestaña nueva.",
     "rp.r1": "Agregué el escáner de recetas con IA, conectando el modelo de visión de Cloudflare Workers AI a la app para que una foto de una tarjeta escrita a mano se convierta en una receta estructurada",
     "rp.r2": "Construí el ajustador de porciones, el modo cocina, las líneas de ingredientes editables, la elección de idioma y el inicio de sesión con solo el nombre",
     "rp.r3": "Diseñé el aspecto y el flujo de cada función, además de la animación de introducción del tazón y el batidor y la animación de “guardando tu receta”",
@@ -304,8 +317,12 @@ const translations = {
     "res.wet.3": "Ho analizzato i dati del sito e le metriche di coinvolgimento degli utenti, ricavando indicazioni che hanno migliorato il tasso di conversione del 15%",
     "res.wet.4": "Ho dimostrato capacità di comunicazione e leadership presentando nuove strategie nelle riunioni settimanali, portando a 2 miglioramenti dei processi a livello aziendale",
     "res.skills": "Competenze",
-    "res.os": "<strong>Sistemi operativi:</strong> Windows, Linux, Unix, macOS",
-    "res.tools": "<strong>Software:</strong> Snowflake, dbt, Excel, Tableau, MySQL, GitHub, n8n, Claude, VS Code",
+    "res.course.h": "Corsi rilevanti:",
+    "res.course.1": "<strong>Sicurezza di Rete e Rischio Informatico</strong> (Kali, Nmap, Metasploit)",
+    "res.course.2": "<strong>Gestione dei Dati</strong> (MySQL)",
+    "res.course.3": "<strong>Progettazione di Sistemi</strong> (Python, VS Code)",
+    "res.course.4": "<strong>Architettura Aziendale</strong> (AWS)",
+    "res.tools": "<strong>Software:</strong> Snowflake, dbt, Excel, Tableau, MySQL, GitHub, n8n, Claude, VS Code, Linux/Unix",
     "res.tech": "<strong>Conoscenze tecniche:</strong> pipeline ETL, progettazione di database, prompt engineering, integrazione di API, dashboard",
     "title.project": "Haley Johnson | Automazione email con IA",
     "proj.demo.h": "Provalo tu",
@@ -315,7 +332,11 @@ const translations = {
     "proj.problem.h": "Il problema",
     "proj.problem": "Parte del mio tirocinio di marketing consisteva nel controllare una casella email condivisa e rispondere a mano sempre alle stesse domande dei clienti, il tipo di lavoro ripetitivo da reception. Il lavoro in sé non mi entusiasmava, ma il problema dietro sì. Così, invece di limitarmi a svolgere il compito, l'ho trasformato in qualcosa che volevo costruire: un assistente automatico che legge ogni messaggio, capisce di cosa ha bisogno il cliente e gli risponde.",
     "proj.look.h": "Uno sguardo al progetto",
-    "proj.look": "Ecco il flusso mentre lo costruisco. Ogni riquadro è un nodo: un trigger, una decisione, una chiamata API o un'azione. Sto tracciando il percorso che un'email compie nel sistema, poi configuro e provo ogni ramo, uno alla volta, prima di collegarlo al successivo. Le icone di avviso indicano i nodi che hanno ancora bisogno di credenziali o configurazione.",
+    "proj.look": "Ogni riquadro è un nodo: un trigger, una decisione, una chiamata API o un'azione. Il percorso qui sopra segue la strada esatta di un'email: entra da Outlook, viene controllata e cercata nel nostro sistema ordini, Claude redige la risposta e poi viene inviata o passata a una persona. Le icone di avviso indicano i nodi che hanno ancora bisogno di credenziali o configurazione mentre lo costruisco.",
+    "tour.overview": "⤢ Panoramica",
+    "tour.prev": "‹ Precedente",
+    "tour.next": "Successivo ›",
+    "tour.hint": "👆 Clicca un nodo numerato per ingrandirlo, o avanza con Precedente / Successivo.",
     "proj.how.h": "Come funziona",
     "proj.how.1": "<strong>Trigger:</strong> Un trigger di Microsoft Outlook avvia il flusso ogni volta che arriva una nuova email.",
     "proj.how.2": "<strong>Smistamento:</strong> La logica condizionale verifica se l'email riguarda un ordine o è una domanda generale.",
@@ -377,18 +398,20 @@ const translations = {
     "cy.role.h": "Il mio ruolo",
     "cy.role": "Ho studiato i metodi di attacco, scritto la storia, progettato le slide e presentato a tutta l’azienda. Per rendere il rischio concreto, ho svolto una dimostrazione dal vivo, controllata e autorizzata, di come una falsa pagina di accesso possa catturare una password, e ho mostrato come le password deboli si possano craccare con John the Ripper e una wordlist personalizzata, trasformando ogni passaggio in una difesa pratica.",
     "cy.tools.h": "Strumenti e competenze",
-    "cy.tools": "John the Ripper · Python · simulazione di phishing · formazione sulla sicurezza",
+    "cy.tools": "microsoftlogin-phishing · John the Ripper · Python · simulazione di phishing · formazione sulla sicurezza",
     "projs.cy.p": "Una password rubata, da un'email falsa a una violazione totale, con una demo interattiva dell'attacco.",
     "cy.try.h": "Provalo: quanto in fretta si cracca?",
     "cy.try.p": "Scegli una password ed esegui un tentativo di cracking simulato. (Solo sensibilizzazione: nulla viene davvero hashato o craccato.)",
     "cy.try.idle": "$ scegli una password sopra e premi Esegui",
     "cy.try.run": "Esegui tentativo",
-    "cy.sub": "Come una password rubata diventa una violazione di tutta l'azienda. Una falsa pagina Microsoft arriva ai dipendenti → credenziali catturate → hash craccati → altre piattaforme sbloccate.",
-    "cy.recap": "<span class=\"cy-recap-star\" aria-hidden=\"true\">✦</span> <span>Un <b>riepilogo</b> rapido e interattivo: un'anteprima della sessione di sensibilizzazione che ho presentato dal vivo. La presentazione completa andava più a fondo ed è stata la vera rivelazione; questa è la versione breve e pratica con cui puoi interagire.</span>",
+    "cy.sub": "Durante il mio tirocinio alla Ford Gum, ho mostrato a diversi reparti dell'azienda esattamente come gli aggressori rubano le credenziali — con una dimostrazione pratica e sicura che ho costruito io stessa. Usando uno strumento di simulazione di phishing open source (microsoftlogin-phishing), ho eseguito un finto login Microsoft, ho catturato le credenziali di prova in un ambiente Excel che ho configurato, ho generato un elenco di password comuni con Claude e ho decifrato i file protetti da password con John the Ripper.",
+    "cy.recap": "<span class=\"cy-recap-star\" aria-hidden=\"true\">✦</span> <span>Questo è un <b>riepilogo</b> breve e interattivo di quella sessione: scorrilo qui sotto.</span>",
+    "cy.demo.cta": "Prova la demo dal vivo ↓",
     "cy.m1": "<strong>Rubare</strong>: una falsa email di Microsoft ti porta a un login imitazione. Scrivi la password. È persa.",
     "cy.m2": "<strong>Craccare</strong>: le password deboli cadono in pochi secondi. Basta un nome, una parola o l'anno.",
     "cy.m3": "<strong>Diffondere</strong>: quella singola password, provata in silenzio su email, Square e ogni altro account.",
     "cy.def.h": "Proteggiti",
+    "cy.deck.h": "La presentazione che ho tenuto",
     "cy.d1": "Controlla il mittente e passa il mouse sui link prima di cliccare",
     "cy.d2": "Usa password lunghe e casuali: la lunghezza batte la complessità",
     "cy.d3": "Una password diversa per ogni account",
@@ -405,7 +428,7 @@ const translations = {
     "cy.sim.restart": "↺ Ricomincia",
     "cy.sim.hint": "Scrivi il nome del file e premi Invio ↵",
     "cy.sim.flash": "Fregato! La tua password è appena stata rubata.",
-    "cy.sim.cue": "👆 Premi Accedi",
+    "cy.sim.cue": "👉 Premi Accedi",
     "title.website": "Haley Johnson | Questo sito web",
     "projs.web": "RecipME",
     "projs.web.p": "Un quaderno di ricette con IA: crea e salva le tue ricette e trasforma quelle cartacee in digitali, tutto in un unico posto.",
@@ -459,7 +482,10 @@ const translations = {
     "rp.role.h": "Il mio ruolo",
     "rp.role": "Le mie compagne, Abby Myers, Mackenzie Stevens e Molly Buras, hanno costruito le fondamenta. Da lì, ho aggiunto tutte le funzioni chiave, progettato l'aspetto e il funzionamento di ognuna, e messo insieme il tutto per il nostro primo posto al Demo Day.",
     "rp.cta.meta": "Scrivi il tuo nome e otterrai il tuo quaderno di ricette privato per 24 ore.",
-    "rp.cta": "Apri RecipME →",
+    "rp.cta": "Clicca qui per visitare il sito →",
+    "rp.code": "Vedi il codice",
+    "rp.visit.lead": "Vuoi provarla tu stesso?",
+    "rp.visit.sub": "Apre l'app RecipME in una nuova scheda.",
     "rp.r1": "Ho aggiunto lo scanner di ricette con IA, collegando il modello di visione di Cloudflare Workers AI all'app così che una foto di una scheda scritta a mano diventi una ricetta strutturata",
     "rp.r2": "Ho costruito il regolatore delle porzioni, la modalità cucina, le righe degli ingredienti modificabili, la scelta della lingua e l'accesso con il solo nome",
     "rp.r3": "Ho progettato l'aspetto e il flusso di ogni funzione, oltre all'animazione introduttiva della ciotola e della frusta e all'animazione “salvataggio della ricetta”",
@@ -943,4 +969,189 @@ if (contactButton) {
     b.addEventListener("click", function(){ setTimeout(function(){ cap.textContent = CAP[lang()][[].indexOf.call(steps, [].find.call(steps,function(s){return !s.hidden;}))]; },0); });
   });
   reset();
+})();
+
+/* Presentation slide viewer (cyber page) */
+(function(){
+  var deck = document.querySelector(".cy-deck");
+  if (!deck) return;
+  var img = deck.querySelector(".deck-slide");
+  var counter = deck.querySelector(".deck-counter");
+  var total = 6, cur = 1;
+  function show(n){
+    cur = ((n - 1) % total + total) % total + 1;
+    img.src = "slides/slide-" + cur + ".jpg";
+    img.alt = "Presentation slide " + cur;
+    counter.textContent = cur + " / " + total;
+  }
+  var prev = deck.querySelector(".deck-prev"), next = deck.querySelector(".deck-next");
+  if (prev) prev.addEventListener("click", function(){ show(cur - 1); });
+  if (next) next.addEventListener("click", function(){ show(cur + 1); });
+  show(1);
+})();
+
+/* ===== Interactive workflow tour (project.html) ===== */
+(function () {
+  var tour = document.getElementById("flow-tour");
+  var cap = document.getElementById("flow-caption");
+  if (!tour || !cap) return;
+
+  var IMG_W = 1201, IMG_H = 559;
+  var stage = tour.querySelector(".tour-stage");
+  var ring = tour.querySelector(".tour-ring");
+  var frame = tour.querySelector(".tour-frame");
+  var elStep = cap.querySelector(".tour-step");
+  var elTitle = cap.querySelector(".tour-title");
+  var elText = cap.querySelector(".tour-text");
+
+  // Overview is index 0. Each node: center (cx,cy), box (w,h) in native image px, zoom z.
+  var NODES = [
+    { cx: 601, cy: 280, w: 0, h: 0, z: 1,
+      t: { en: "The whole flow", es: "El flujo completo", it: "L'intero flusso" },
+      d: { en: "Every box is a node — a trigger, a decision, an API call, or an action. Click any numbered node to jump straight to it, or step through with Previous / Next.",
+           es: "Cada caja es un nodo: un disparador, una decisión, una llamada a una API o una acción. Haz clic en cualquier nodo numerado para ir directo a él, o avanza con Anterior / Siguiente.",
+           it: "Ogni riquadro è un nodo: un trigger, una decisione, una chiamata API o un'azione. Clicca un nodo numerato per andarci subito, o avanza con Precedente / Successivo." } },
+    { cx: 130, cy: 92, w: 120, h: 120, z: 2.3,
+      t: { en: "Outlook trigger", es: "Disparador de Outlook", it: "Trigger di Outlook" },
+      d: { en: "It starts here. A new email hits our shared inbox and kicks off the whole flow automatically — no one has to be sitting there watching it.",
+           es: "Todo empieza aquí. Un correo nuevo llega a la bandeja compartida y arranca el flujo automáticamente — nadie tiene que estar vigilándolo.",
+           it: "Tutto parte da qui. Una nuova email arriva nella casella condivisa e avvia il flusso in automatico — nessuno deve stare lì a controllare." } },
+    { cx: 130, cy: 200, w: 120, h: 120, z: 2.3,
+      t: { en: "Email cleanup (deactivated)", es: "Limpieza de correo (desactivada)", it: "Pulizia email (disattivata)" },
+      d: { en: "A planned step I haven't set up yet, so it's switched off for now. Once I configure it, it'll normalize each incoming email before routing — stripping signatures, quoted threads, and HTML so the downstream nodes parse clean text. Until then, the flow runs straight from the trigger to the first decision.",
+           es: "Un paso planeado que todavía no he configurado, así que por ahora está desactivado. Cuando lo configure, normalizará cada correo entrante antes de enrutarlo — quitará firmas, hilos citados y HTML para que los nodos siguientes lean texto limpio. Hasta entonces, el flujo va directo del disparador a la primera decisión.",
+           it: "Un passaggio pianificato che non ho ancora configurato, quindi per ora è disattivato. Una volta configurato, normalizzerà ogni email in arrivo prima dell'instradamento — rimuove firme, thread citati e HTML così i nodi successivi leggono testo pulito. Fino ad allora, il flusso va dritto dal trigger alla prima decisione." } },
+    { cx: 113, cy: 413, w: 120, h: 120, z: 2.3,
+      t: { en: "Is this about an order?", es: "¿Es sobre un pedido?", it: "Riguarda un ordine?" },
+      d: { en: "First decision. The flow checks what the email is actually asking. If it's not about an order, it peels off to a set of canned replies instead.",
+           es: "Primera decisión. El flujo revisa qué pide el correo. Si no es sobre un pedido, se desvía a un conjunto de respuestas predefinidas.",
+           it: "Prima decisione. Il flusso controlla cosa chiede l'email. Se non riguarda un ordine, devia verso una serie di risposte predefinite." } },
+    { cx: 230, cy: 462, w: 120, h: 120, z: 2.3,
+      t: { en: "Canned responses", es: "Respuestas predefinidas", it: "Risposte predefinite" },
+      d: { en: "The off-ramp for non-order emails. If the message isn't about an order, it gets a ready-made reply from a set of canned responses instead of running through the whole lookup.",
+           es: "La salida para los correos que no son de pedidos. Si el mensaje no trata de un pedido, recibe una respuesta ya preparada de un conjunto de respuestas predefinidas en lugar de pasar por toda la búsqueda.",
+           it: "L'uscita per le email che non riguardano ordini. Se il messaggio non riguarda un ordine, riceve una risposta già pronta da una serie di risposte predefinite invece di passare per tutta la ricerca." } },
+    { cx: 224, cy: 303, w: 120, h: 120, z: 2.3,
+      t: { en: "Is there an order number?", es: "¿Hay número de pedido?", it: "C'è un numero d'ordine?" },
+      d: { en: "If it is an order, does the email already include an order number? If not, it emails the customer back to ask for one.",
+           es: "Si es un pedido, ¿el correo ya incluye el número? Si no, le escribe al cliente para pedírselo.",
+           it: "Se è un ordine, l'email include già il numero? In caso contrario, scrive al cliente per chiederlo." } },
+    { cx: 318, cy: 368, w: 130, h: 120, z: 2.3,
+      t: { en: "Ask for the order number", es: "Pedir el número de pedido", it: "Chiedi il numero d'ordine" },
+      d: { en: "The other off-ramp. If it's an order email but there's no order number, this emails the customer back to ask for one — so the flow has what it needs before it looks anything up.",
+           es: "La otra salida. Si es un correo de pedido pero no incluye el número, este le escribe al cliente para pedírselo — así el flujo tiene lo que necesita antes de buscar nada.",
+           it: "L'altra uscita. Se è un'email di ordine ma manca il numero, questo scrive al cliente per chiederlo — così il flusso ha ciò che gli serve prima di cercare qualcosa." } },
+    { cx: 318, cy: 235, w: 130, h: 120, z: 2.3,
+      t: { en: "Pull the order number", es: "Extraer el número de pedido", it: "Estrai il numero d'ordine" },
+      d: { en: "Got a number? This node pulls it right out of the email text so the next step can look it up.",
+           es: "¿Hay número? Este nodo lo extrae del texto del correo para que el siguiente paso pueda buscarlo.",
+           it: "C'è un numero? Questo nodo lo estrae dal testo dell'email così il passo successivo può cercarlo." } },
+    { cx: 411, cy: 176, w: 155, h: 135, z: 2.2,
+      t: { en: "Live order lookup", es: "Consulta del pedido en vivo", it: "Ricerca ordine in tempo reale" },
+      d: { en: "Here's the live part: a handwritten JSON request calls our order system's API and pulls that real order — its status, the items, all of it.",
+           es: "Aquí está la parte en vivo: una petición JSON escrita a mano llama a la API del sistema de pedidos y trae el pedido real — su estado, los artículos, todo.",
+           it: "Ecco la parte dal vivo: una richiesta JSON scritta a mano chiama l'API del sistema ordini e recupera l'ordine reale — stato, articoli, tutto." } },
+    { cx: 565, cy: 210, w: 130, h: 120, z: 2.3,
+      t: { en: "Did we find it?", es: "¿Lo encontramos?", it: "L'abbiamo trovato?" },
+      d: { en: "A quick check: did the lookup actually find that order? Two paths open up from here.",
+           es: "Una comprobación rápida: ¿la búsqueda encontró el pedido? Desde aquí se abren dos caminos.",
+           it: "Un controllo rapido: la ricerca ha trovato l'ordine? Da qui si aprono due strade." } },
+    { cx: 683, cy: 198, w: 165, h: 210, z: 1.8,
+      t: { en: "Hand Claude the facts", es: "Dar los hechos a Claude", it: "Passa i fatti a Claude" },
+      d: { en: "Either way, it hands Claude the real context — \u201Cfound it, here are the details\u201D or \u201Ccouldn't find it.\u201D That way the reply is grounded in facts, not guessed.",
+           es: "En ambos casos, le pasa a Claude el contexto real — \u201Clo encontré, estos son los datos\u201D o \u201Cno lo encontré.\u201D Así la respuesta se basa en hechos, no en suposiciones.",
+           it: "In entrambi i casi, passa a Claude il contesto reale — \u201Ctrovato, ecco i dettagli\u201D o \u201Cnon trovato.\u201D Così la risposta si basa sui fatti, non su supposizioni." } },
+    { cx: 897, cy: 392, w: 145, h: 135, z: 2.2,
+      t: { en: "Claude writes the reply", es: "Claude escribe la respuesta", it: "Claude scrive la risposta" },
+      d: { en: "The AI node. It drafts a tailored reply using everything we gathered — the order details and the right tone for the situation.",
+           es: "El nodo de IA. Redacta una respuesta a medida usando todo lo reunido — los datos del pedido y el tono adecuado para la situación.",
+           it: "Il nodo IA. Redige una risposta su misura usando tutto ciò che abbiamo raccolto — i dettagli dell'ordine e il tono giusto per la situazione." } },
+    { cx: 1007, cy: 390, w: 150, h: 135, z: 2.1,
+      t: { en: "The 95% confidence gate", es: "El filtro de confianza del 95%", it: "Il filtro di confidenza al 95%" },
+      d: { en: "My safety net. The draft only auto-sends if it clears a confidence check — so a human stays in the loop for anything shaky.",
+           es: "Mi red de seguridad. El borrador solo se envía solo si supera una comprobación de confianza — así una persona revisa cualquier caso dudoso.",
+           it: "La mia rete di sicurezza. La bozza si invia da sola solo se supera un controllo di confidenza — così una persona resta nel giro per i casi incerti." } },
+    { cx: 1109, cy: 394, w: 175, h: 210, z: 1.75,
+      t: { en: "Send, or flag a human", es: "Enviar, o avisar a una persona", it: "Invia, o segnala a una persona" },
+      d: { en: "High confidence \u2192 the reply goes straight to the customer. Low confidence \u2192 it flags a teammate to review first. That's the whole loop, start to finish.",
+           es: "Confianza alta \u2192 la respuesta va directa al cliente. Confianza baja \u2192 avisa a un compañero para que la revise antes. Ese es el ciclo completo, de principio a fin.",
+           it: "Confidenza alta \u2192 la risposta va dritta al cliente. Confidenza bassa \u2192 segnala a un collega di revisionarla prima. Questo è l'intero ciclo, dall'inizio alla fine." } }
+  ];
+  var TOTAL = NODES.length - 1; // node count, excluding overview
+  var cur = 0;
+
+  function lng() {
+    var l = document.documentElement.lang;
+    return (l === "es" || l === "it") ? l : "en";
+  }
+  function ovLabel() {
+    var l = lng();
+    return l === "es" ? "Vista general" : l === "it" ? "Panoramica" : "Overview";
+  }
+
+  // Build numbered, clickable badges over each node (overview interaction)
+  NODES.forEach(function (n, i) {
+    if (i === 0) return;
+    var hs = document.createElement("button");
+    hs.type = "button";
+    hs.className = "tour-badge";
+    hs.textContent = i;
+    hs.style.left = (n.cx / IMG_W * 100) + "%";
+    hs.style.top = (n.cy / IMG_H * 100) + "%";
+    hs.setAttribute("aria-label", "Zoom to step " + i + ": " + n.t.en);
+    hs.addEventListener("click", function () { go(i); });
+    stage.appendChild(hs);
+  });
+
+  function go(i) {
+    cur = (i + NODES.length) % NODES.length;
+    var n = NODES[cur];
+    var fw = frame.clientWidth, fh = frame.clientHeight;
+    var factor = fw / IMG_W;
+    var z = n.z;
+    var tx = fw / 2 - z * n.cx * factor;
+    var ty = fh / 2 - z * n.cy * factor;
+    stage.style.transform = "translate(" + tx + "px," + ty + "px) scale(" + z + ")";
+    tour.classList.toggle("is-overview", cur === 0);
+
+    if (cur === 0) {
+      ring.style.width = "0px";
+      ring.style.height = "0px";
+    } else {
+      ring.style.width = (n.w * factor * z) + "px";
+      ring.style.height = (n.h * factor * z) + "px";
+    }
+    render();
+  }
+
+  function render() {
+    var n = NODES[cur], l = lng();
+    elStep.textContent = cur === 0 ? ovLabel() : (cur + " / " + TOTAL);
+    elTitle.textContent = n.t[l];
+    elText.textContent = n.d[l];
+  }
+
+  document.querySelector(".tour-prev").addEventListener("click", function () {
+    go(cur === 0 ? TOTAL : cur - 1);
+  });
+  document.querySelector(".tour-next").addEventListener("click", function () {
+    go(cur >= TOTAL ? 0 : cur + 1);
+  });
+  tour.querySelector(".tour-reset").addEventListener("click", function () { go(0); });
+
+  frame.setAttribute("tabindex", "0");
+  frame.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { e.preventDefault(); go(cur >= TOTAL ? 0 : cur + 1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); go(cur === 0 ? TOTAL : cur - 1); }
+  });
+
+  // Re-render captions + re-fit the current node when language or size changes
+  new MutationObserver(function () { render(); }).observe(
+    document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  var rt;
+  window.addEventListener("resize", function () {
+    clearTimeout(rt); rt = setTimeout(function () { go(cur); }, 150);
+  });
+
+  go(0);
 })();

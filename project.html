@@ -4,6 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title.project">Haley Johnson | AI Email Automation</title>
+
+  <!-- Link preview (LinkedIn, Slack, texts, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haley Johnson | AI Email Automation">
+  <meta property="og:description" content="An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude — walk the live flow.">
+  <meta property="og:image" content="https://haleywaley.github.io/resume-website/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://haleywaley.github.io/resume-website/project.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haley Johnson | AI Email Automation">
+  <meta name="twitter:description" content="An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude — walk the live flow.">
+  <meta name="twitter:image" content="https://haleywaley.github.io/resume-website/preview.png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -33,16 +46,29 @@
 
     <section>
       <h2 data-i18n="proj.look.h">A Look Into the Project</h2>
-      <figure class="window">
+      <figure class="window tour is-overview" id="flow-tour">
         <div class="window-bar" aria-hidden="true">
-          <span></span><span></span><span></span>
           <p>n8n · email-automation</p>
         </div>
-        <button class="window-image" type="button" aria-label="Enlarge workflow screenshot">
-          <img src="n8n-workflow.png" alt="The n8n workflow: an Outlook trigger feeding decision nodes, a Square API order lookup, a Claude prompt node, and a confidence check that either sends the reply or alerts the team">
-        </button>
+        <div class="tour-frame">
+          <div class="tour-stage">
+            <img src="n8n-workflow.png" alt="The n8n workflow: an Outlook trigger feeding decision nodes, a Square API order lookup, a Claude prompt node, and a confidence check that either sends the reply or alerts the team">
+          </div>
+          <div class="tour-ring" aria-hidden="true"></div>
+          <button class="tour-reset" type="button" data-i18n="tour.overview" aria-label="Back to the full view">⤢ Overview</button>
+        </div>
       </figure>
-      <p data-i18n="proj.look">This is the workflow as I'm building it. Each box is a node: a trigger, a decision, an API call, or an action. I'm mapping the path an email takes through the system, then configuring and testing each branch one at a time before connecting it to the next. The warning icons mark nodes that still need credentials or configuration.</p>
+      <div class="tour-controls">
+        <button class="tour-step-btn tour-prev" type="button" data-i18n="tour.prev">‹ Previous</button>
+        <button class="tour-step-btn tour-next" type="button" data-i18n="tour.next">Next ›</button>
+      </div>
+      <div class="tour-caption" id="flow-caption">
+        <span class="tour-step"></span>
+        <h3 class="tour-title"></h3>
+        <p class="tour-text"></p>
+      </div>
+      <p class="tour-hint" data-i18n="tour.hint">👆 Click any numbered node to zoom in — or step through with Previous / Next.</p>
+      <p data-i18n="proj.look">Every box is a node — a trigger, a decision, an API call, or an action. The tour above follows the exact path an email takes: in through Outlook, checked and looked up against our order system, drafted by Claude, then either sent or handed to a person. The warning icons mark nodes that still need credentials or config as I build it out.</p>
     </section>
 
     <section>
