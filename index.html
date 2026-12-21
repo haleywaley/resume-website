@@ -4,6 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title data-i18n="title.home">Haley Johnson | Information Systems and Analytics</title>
+
+  <!-- Link preview (LinkedIn, Slack, texts, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haley Johnson — Portfolio">
+  <meta property="og:description" content="Information Systems & Analytics student at LSU. Projects in data engineering, AI automation, and cybersecurity, plus certifications.">
+  <meta property="og:image" content="https://haleywaley.github.io/resume-website/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://haleywaley.github.io/resume-website/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haley Johnson — Portfolio">
+  <meta name="twitter:description" content="Information Systems & Analytics student at LSU. Projects in data engineering, AI automation, and cybersecurity.">
+  <meta name="twitter:image" content="https://haleywaley.github.io/resume-website/preview.png">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,12 +39,13 @@
   <main class="page-card">
     <section id="profile">
       <div class="photo-wrap">
-        <div class="photo-zoom">
-          <img src="haley.jpg" alt="Haley Johnson smiling under a tree by a lake">
-          <span class="sparkle" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10 Z" fill="#fff"/></svg>
-          </span>
-        </div>
+        <!-- Photo + sparkle live in ONE svg, so the star is locked to the eye in image space and can't drift -->
+        <svg class="photo-zoom" viewBox="0 0 280 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Haley Johnson smiling under a tree by a lake">
+          <image href="haley.jpg" x="0" y="0" width="280" height="280" preserveAspectRatio="xMidYMid slice"/>
+          <g class="sparkle" aria-hidden="true">
+            <path d="M130 92 L131.8 97.2 L137 99 L131.8 100.8 L130 106 L128.2 100.8 L123 99 L128.2 97.2 Z" fill="#fff"/>
+          </g>
+        </svg>
       </div>
       <p class="cta-wrap"><a href="mailto:hjoh138@lsu.edu" class="contact-cta" data-i18n="home.cta">Contact me</a></p>
       <h1 data-i18n="home.hi">Hi, I'm Haley.</h1>
