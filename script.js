@@ -29,7 +29,7 @@ const translations = {
     "home.hi": "Hola, soy Haley.",
     "home.cta": "Contáctame",
     "home.p1": "Soy estudiante de Sistemas de Información y Analítica en LSU, y me gradúo en diciembre de 2026. Estoy en mi mejor momento en el lado técnico de los negocios, sobre todo en ingeniería de datos, automatización con IA, ciberseguridad y diseño de aplicaciones.",
-    "home.p2": "Ahora mismo soy practicante de Analítica/Marketing en Ford Gum, donde construyo cosas que hacen que el negocio funcione mejor: plantillas de correo personalizadas, un flujo automatizado de informes de GA4 en Python, un flujo de trabajo con IA que responde los correos de clientes por sí solo y una sesión de concienciación sobre ciberseguridad para toda la empresa. Además, como Analista de Operaciones de TI en LSU, mantengo los sistemas y las redes en funcionamiento y ayudo a la gente a resolver problemas técnicos rápido. Todo empezó en 2024 con mi primera práctica en Wet Sounds, donde usé SEO, pruebas A/B y análisis de datos para mejorar una campaña de interacción con clientes.",
+    "home.p2": "Ahora mismo soy practicante de Analítica/Marketing en Ford Gum, donde construyo cosas que hacen que el negocio funcione mejor: plantillas de correo personalizadas, un dashboard de Tableau para nuestra analítica de marketing, un flujo de trabajo con IA que responde los correos de clientes por sí solo y una sesión de concienciación sobre ciberseguridad para toda la empresa. Además, como Analista de Operaciones de TI en LSU, mantengo los sistemas y las redes en funcionamiento y ayudo a la gente a resolver problemas técnicos rápido. Todo empezó en 2024 con mi primera práctica en Wet Sounds, donde usé SEO, pruebas A/B y análisis de datos para mejorar una campaña de interacción con clientes.",
     "home.p3": "Lo que más disfruto es la variedad en mi trabajo, ver una idea cobrar vida y ser creativa con soluciones poco convencionales. Busco una empresa que valore los retos, el aprendizaje continuo y la creatividad: un lugar donde pueda seguir encontrando las partes desordenadas de un proceso y construir algo mejor.",
     "home.p4": "Echa un vistazo a mi <a href=\"resume.html\">currículum</a> y al <a href=\"project.html\">proyecto</a> del que estoy más orgullosa. ¡Me encantaría conectar!",
     "home.skills": "Habilidades",
@@ -277,7 +277,7 @@ const translations = {
     "home.hi": "Ciao, sono Haley.",
     "home.cta": "Contattami",
     "home.p1": "Sono una studentessa di Sistemi Informativi e Analytics alla LSU e mi laureo a dicembre 2026. Do il meglio sul lato tecnico del business, soprattutto in ingegneria dei dati, automazione con l'IA, cybersecurity e design di app.",
-    "home.p2": "In questo momento sono stagista di Analytics/Marketing alla Ford Gum, dove costruisco cose che fanno funzionare meglio l'azienda: template email personalizzati, una pipeline automatizzata di reportistica GA4 in Python, un flusso di lavoro con IA che risponde da solo alle email dei clienti e una sessione di sensibilizzazione sulla cybersecurity per tutta l'azienda. Oltre a questo, come IT Operations Analyst alla LSU, tengo in funzione sistemi e reti e aiuto le persone a risolvere in fretta i problemi tecnici. Tutto è iniziato nel 2024 con il mio primo stage alla Wet Sounds, dove ho usato SEO, test A/B e analisi dei dati per migliorare una campagna di coinvolgimento dei clienti.",
+    "home.p2": "In questo momento sono stagista di Analytics/Marketing alla Ford Gum, dove costruisco cose che fanno funzionare meglio l'azienda: template email personalizzati, una dashboard Tableau per la nostra analisi di marketing, un flusso di lavoro con IA che risponde da solo alle email dei clienti e una sessione di sensibilizzazione sulla cybersecurity per tutta l'azienda. Oltre a questo, come IT Operations Analyst alla LSU, tengo in funzione sistemi e reti e aiuto le persone a risolvere in fretta i problemi tecnici. Tutto è iniziato nel 2024 con il mio primo stage alla Wet Sounds, dove ho usato SEO, test A/B e analisi dei dati per migliorare una campagna di coinvolgimento dei clienti.",
     "home.p3": "Ciò che mi piace di più è la varietà nel lavoro, vedere un'idea prendere vita ed essere creativa con soluzioni non convenzionali. Cerco un'azienda che valorizzi le sfide, l'apprendimento continuo e la creatività: un posto dove poter continuare a trovare le parti disordinate di un processo e costruire qualcosa di meglio.",
     "home.p4": "Dai un'occhiata al mio <a href=\"resume.html\">curriculum</a> e al <a href=\"project.html\">progetto</a> di cui vado più fiera. Mi farebbe piacere entrare in contatto!",
     "home.skills": "Competenze",
@@ -1134,6 +1134,7 @@ if (contactButton) {
     elStep.textContent = cur === 0 ? ovLabel() : (cur + " / " + TOTAL);
     elTitle.textContent = n.t[l];
     elText.textContent = n.d[l];
+    cap.classList.remove("pop"); void cap.offsetWidth; cap.classList.add("pop");
   }
 
   document.querySelector(".tour-prev").addEventListener("click", function () {
@@ -1162,6 +1163,8 @@ if (contactButton) {
   var startBtn = tour.querySelector(".tour-start");
   if (startBtn) startBtn.addEventListener("click", function () {
     tour.classList.remove("not-started");
+    var top = document.querySelector(".tour-top");
+    if (top) top.classList.remove("is-hidden");
     go(1);
   });
 })();
