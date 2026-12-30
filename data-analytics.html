@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.da">Haley Johnson | Data Analytics</title>
+
+  <!-- Link preview (LinkedIn, Slack, texts, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haley Johnson | Data Analytics">
+  <meta property="og:description" content="A 3-page Power BI dashboard that tracks how products stack up against competitors week over week — built on a star-schema model with DAX.">
+  <meta property="og:image" content="https://haleywaley.github.io/resume-website/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://haleywaley.github.io/resume-website/data-analytics.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Haley Johnson | Data Analytics">
+  <meta name="twitter:description" content="A 3-page Power BI dashboard that tracks how products stack up against competitors week over week — built on a star-schema model with DAX.">
+  <meta name="twitter:image" content="https://haleywaley.github.io/resume-website/preview.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Haley Johnson</a>
+    <nav>
+      <a href="resume.html" data-i18n="nav.resume">Resume</a>
+      <a href="projects.html" data-i18n="nav.project">Projects</a>
+      <a href="certifications.html" data-i18n="nav.certs">Certifications</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="en">EN</button>
+      <button type="button" data-set-lang="es">ES</button>
+      <button type="button" data-set-lang="it">IT</button>
+    </div>
+  </header>
+
+  <main class="page-card da-page">
+    <div class="da-hero">
+      <span class="rp-hero-spark" aria-hidden="true">✦</span>
+      <h1 class="rp-title">Data Analytics</h1>
+      <p class="da-rundown">A 3-page Power BI dashboard that tracks how our products stack up against their competitors week over week — rank, price, deals, stock, and reviews. I collected the data by hand, modeled it with a star schema, and turned it into clear "where we're winning and losing" views.</p>
+      <div class="da-dl">
+        <a class="da-dl-btn" href="amazon-dashboard-portfolio.pbit" download>
+          <span class="da-dl-ic" aria-hidden="true">↓</span> Download my custom template
+        </a>
+        <p class="da-dl-note">Built from scratch in Power BI — open it and plug in your own data.</p>
+      </div>
+    </div>
+
+    <section class="da-sec">
+      <h2>Why I built it</h2>
+      <p>I needed a way to keep track of how our products were doing against their competitors — their rankings, prices, and deals — so we could see what was working and strategize off of it.</p>
+    </section>
+
+    <section class="da-sec">
+      <h2>What it is</h2>
+      <p>Each week I manually collected product data off Amazon and saved it into an Excel sheet. Then I built a 3-page Power BI dashboard on top of it: an <strong>Activity Summary</strong> that shows where we're winning and losing, a <strong>Head-to-Head</strong> view that tracks rank over time, and a <strong>Product Explorer</strong> for digging into any product and any metric.</p>
+      <p class="da-ai-note">I designed and built the dashboard myself. The one place I used AI was Claude, to help write some of the DAX measures.</p>
+    </section>
+
+    <section class="da-sec">
+      <h2>What I learned</h2>
+      <p>When I was gathering the data, I kept thinking, "this isn't going to be much." But once I built it out and it was finished, it told an amazing story. Data can look small when you're capturing it — but once you organize it, it tells a big story.</p>
+    </section>
+
+    <section class="da-gallery">
+      <div class="da-grid">
+        <figure class="da-cell">
+          <span class="da-cell-page">Activity Summary</span>
+          <img src="da-images/activity-before.png" alt="Activity Summary page while being built" loading="lazy">
+          <figcaption class="da-cap-before">Before</figcaption>
+        </figure>
+        <figure class="da-cell">
+          <span class="da-cell-page">Head-to-Head</span>
+          <img src="da-images/headtohead-before.png" alt="Head-to-Head page while being built" loading="lazy">
+          <figcaption class="da-cap-before">Before</figcaption>
+        </figure>
+        <figure class="da-cell">
+          <span class="da-cell-page">Product Explorer</span>
+          <img src="da-images/explorer-before.png" alt="Product Explorer page while being built" loading="lazy">
+          <figcaption class="da-cap-before">Before</figcaption>
+        </figure>
+        <figure class="da-cell">
+          <img src="da-images/activity-after.png" alt="Finished Activity Summary page" loading="lazy">
+          <figcaption class="da-cap-after">After</figcaption>
+        </figure>
+        <figure class="da-cell">
+          <img src="da-images/headtohead-after.png" alt="Finished Head-to-Head page" loading="lazy">
+          <figcaption class="da-cap-after">After</figcaption>
+        </figure>
+        <figure class="da-cell">
+          <img src="da-images/explorer-after.png" alt="Finished Product Explorer page" loading="lazy">
+          <figcaption class="da-cap-after">After</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="da-divider">
+
+    <section class="da-sec da-model">
+      <h2>The data model</h2>
+      <p>Under the hood it's a <strong>star schema</strong>: the weekly snapshots are the fact table, with products and weeks as dimension tables (the weeks table built in DAX).</p>
+      <figure class="da-shot da-shot-model"><img src="da-images/data-model.png" alt="Power BI star-schema data model: Snapshots fact table linked to Listings, Weeks, Highlights, and Metrics" loading="lazy"></figure>
+    </section>
+
+    <p class="da-synthetic da-synthetic-end">Uses synthetic data modeled on a real workflow — all brands and numbers are fictional.</p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
