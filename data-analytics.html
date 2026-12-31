@@ -39,12 +39,11 @@
     <div class="da-hero">
       <span class="rp-hero-spark" aria-hidden="true">✦</span>
       <h1 class="rp-title">Data Analytics</h1>
-      <p class="da-rundown">A 3-page Power BI dashboard that tracks how our products stack up against their competitors week over week — rank, price, deals, stock, and reviews. I collected the data by hand, modeled it with a star schema, and turned it into clear "where we're winning and losing" views.</p>
+      <p class="da-rundown">A 3-page Power BI dashboard that I built from scratch to track how our products stack up against their competitors week over week — rank, price, deals, stock, and reviews. I collected the data by hand and turned it into clear "where we're winning and losing" views.</p>
       <div class="da-dl">
         <a class="da-dl-btn" href="amazon-dashboard-portfolio.pbit" download>
           <span class="da-dl-ic" aria-hidden="true">↓</span> Download my custom template
         </a>
-        <p class="da-dl-note">Built from scratch in Power BI — open it and plug in your own data.</p>
       </div>
     </div>
 
@@ -64,32 +63,19 @@
       <p>When I was gathering the data, I kept thinking, "this isn't going to be much." But once I built it out and it was finished, it told an amazing story. Data can look small when you're capturing it — but once you organize it, it tells a big story.</p>
     </section>
 
-    <section class="da-sec da-live">
-      <h2>See it live</h2>
-      <p>This is the real Power BI dashboard, running right here on my site — I published it from Power BI and used an embed code to bring it straight onto this page. Click around it yourself: use the slicers to filter by week and matchup, and switch between the Activity Summary, Head-to-Head, and Product Explorer pages along the bottom.</p>
-      <p class="da-embed-brand"><span class="da-live-dot" aria-hidden="true"></span> Live on Microsoft Power BI</p>
-      <div class="da-embed">
-        <iframe title="amazon-dashboard-portfolio" src="https://app.powerbi.com/view?r=eyJrIjoiYzU4ZWM5MzAtMGVkMS00NTY2LTk4OTItOTFiOGM2NjdjN2ZiIiwidCI6ImMyZjQ3YTIwLTQ4OWEtNGU3MC1hNTFlLWFjNWQ3MTY5ZGExMSJ9" frameborder="0" allowfullscreen="true" loading="lazy"></iframe>
-      </div>
-      <p class="da-embed-note">Best viewed on a computer. Uses synthetic data — all brands and numbers are fictional.</p>
-    </section>
-
     <section class="da-gallery">
       <div class="da-grid">
         <figure class="da-cell">
-          <span class="da-cell-page">Activity Summary</span>
+          <figcaption class="da-cap-before">Before</figcaption>
           <img src="da-images/activity-before.png" alt="Activity Summary page while being built" loading="lazy">
-          <figcaption class="da-cap-before">Before</figcaption>
         </figure>
         <figure class="da-cell">
-          <span class="da-cell-page">Head-to-Head</span>
+          <figcaption class="da-cap-before">Before</figcaption>
           <img src="da-images/headtohead-before.png" alt="Head-to-Head page while being built" loading="lazy">
-          <figcaption class="da-cap-before">Before</figcaption>
         </figure>
         <figure class="da-cell">
-          <span class="da-cell-page">Product Explorer</span>
-          <img src="da-images/explorer-before.png" alt="Product Explorer page while being built" loading="lazy">
           <figcaption class="da-cap-before">Before</figcaption>
+          <img src="da-images/explorer-before.png" alt="Product Explorer page while being built" loading="lazy">
         </figure>
         <figure class="da-cell">
           <img src="da-images/activity-after.png" alt="Finished Activity Summary page" loading="lazy">
@@ -104,14 +90,6 @@
           <figcaption class="da-cap-after">After</figcaption>
         </figure>
       </div>
-    </section>
-
-    <hr class="da-divider">
-
-    <section class="da-sec da-model">
-      <h2>The data model</h2>
-      <p>Under the hood it's a <strong>star schema</strong>: the weekly snapshots are the fact table, with products and weeks as dimension tables (the weeks table built in DAX).</p>
-      <figure class="da-shot da-shot-model"><img src="da-images/data-model.png" alt="Power BI star-schema data model: Snapshots fact table linked to Listings, Weeks, Highlights, and Metrics" loading="lazy"></figure>
     </section>
 
     <p class="da-synthetic da-synthetic-end">Uses synthetic data modeled on a real workflow — all brands and numbers are fictional.</p>
