@@ -1610,10 +1610,16 @@ a.proj-card:hover .proj-link { text-decoration: underline; }
 .da-hero { text-align: center; margin-bottom: 2.2rem; }
 .da-rundown {
   max-width: 680px;
-  margin: 0.8rem auto 1.1rem;
+  margin: 0.8rem auto 0.6rem;
   color: var(--plum);
   line-height: 1.6;
   font-size: 1.05rem;
+}
+.da-source-note {
+  margin: 0 auto 1.1rem;
+  font-size: 0.86rem;
+  font-style: italic;
+  color: #9a7486;
 }
 .da-tags { justify-content: center; }
 
@@ -1662,7 +1668,6 @@ a.proj-card:hover .proj-link { text-decoration: underline; }
   background: #fff;
 }
 .da-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.da-live > p:first-of-type { margin-bottom: 2rem; }
 .da-embed-brand {
   display: flex;
   width: fit-content;
