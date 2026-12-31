@@ -53,12 +53,12 @@
       <p class="res-course-lead"><strong data-i18n="res.course.h">Relevant coursework:</strong></p>
       <ul class="res-course">
         <li data-i18n="res.course.1"><strong>Network Security &amp; Cyber Risk</strong> (Kali, Nmap, Metasploit)</li>
-        <li data-i18n="res.course.2"><strong>Data Management</strong> (MySQL)</li>
+        <li data-i18n="res.course.2"><strong>Data Management</strong> (MySQL, data structures)</li>
         <li data-i18n="res.course.3"><strong>Systems Design</strong> (Python, VS Code)</li>
         <li data-i18n="res.course.4"><strong>Enterprise Architecture</strong> (AWS)</li>
       </ul>
-      <p data-i18n="res.tools"><strong>Software:</strong> Snowflake, dbt, Excel, Tableau, MySQL, GitHub, n8n, Claude, VS Code, Linux/Unix</p>
-      <p data-i18n="res.tech"><strong>Technical knowledge:</strong> ETL Pipelines, Database Design, Prompt Engineering, API Integration, Dashboards</p>
+      <p data-i18n="res.tools"><strong>Software:</strong> Power BI, Power Query, DAX, Claude, n8n, AWS, GitHub, MySQL, Excel, VS Code</p>
+      <p data-i18n="res.tech"><strong>Technical knowledge:</strong> Database Design, API Integration, Network Security, Data Modeling, Workflow Automation, Prompt Engineering, Cloud (AWS)</p>
     </section>
     <section class="rs">
       <h2 class="rs-title" data-i18n="res.experience">Experience</h2>
@@ -68,10 +68,10 @@
         <span class="job-date" data-i18n="res.ford.d">June 2025 – Present, Remote</span>
       </div>
       <ul>
-        <li data-i18n="res.ford.1">Coded customized HTML and CSS email templates that improved user experience and helped drive website traffic and sales</li>
-        <li data-i18n="res.ford.2">Built a 3-page Power BI dashboard that tracks competitor products on Amazon week over week — rank, price, category, deals, stock, and reviews — using a star-schema model and DAX measures to surface where products are winning and losing</li>
-        <li data-i18n="res.ford.3">Developed an n8n AI automation to streamline customer email handling (in progress)</li>
+        <li data-i18n="res.ford.2">Built a 3-page Power BI dashboard tracking competitors on Amazon weekly (rank, price, deals, stock, reviews) with a star-schema model and DAX measures</li>
+        <li data-i18n="res.ford.3">Building an n8n workflow with Square API order lookups and Claude API reply drafting (in progress)</li>
         <li data-i18n="res.ford.4">Developed and delivered a company-wide cybersecurity awareness session on BEC for credential theft vectors, hash cracking, and secure verification workflows</li>
+        <li data-i18n="res.ford.1">Coded customized HTML and CSS email templates that improved user experience and helped drive website traffic and sales</li>
       </ul>
 
       <div class="job-row">
@@ -91,7 +91,7 @@
       </div>
       <ul>
         <li data-i18n="res.wet.1">Designed, implemented, and managed 3 concurrent projects using Asana, achieving 100% timely delivery</li>
-        <li data-i18n="res.wet.2">Used SEO, AI, and A/B testing to develop and execute a customer engagement campaign that boosted email open rates by 20%</li>
+        <li data-i18n="res.wet.2">Utilized SEO, AI, and A/B testing to develop and execute a customer engagement campaign that boosted email open rates by 20%</li>
         <li data-i18n="res.wet.3">Analyzed website data and user engagement metrics, producing insights that improved conversion rates by 15%</li>
         <li data-i18n="res.wet.4">Demonstrated communication and leadership by presenting new strategies during weekly meetings, leading to 2 company-wide process improvements</li>
       </ul>
@@ -99,18 +99,18 @@
     <section class="rs">
       <h2 class="rs-title" data-i18n="res.projects">Projects</h2>
 
-      <h3 class="proj-title" data-i18n="res.p1.h">AI Email Automation</h3>
-      <p class="tags"><span>n8n</span><span>Claude</span><span>Square API</span><span>Microsoft Outlook</span></p>
-      <ul>
-        <li data-i18n="res.p1.1">Designed a self-initiated AI workflow that reads customer emails, looks up orders through the Square API, and drafts replies with Claude</li>
-        <li data-i18n="res.p1.2">Built a 95% confidence check that sends strong replies automatically and routes the rest to a team member for review</li>
-      </ul>
-
-      <h3 class="proj-title" data-i18n="res.p2.h">Competitive Product Dashboard (Power BI)</h3>
+      <h3 class="proj-title" data-i18n="res.p2.h">Competitive Product Dashboard</h3>
       <p class="tags" data-i18n="res.p2.t"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Star Schema</span><span>Excel</span></p>
       <ul>
-        <li data-i18n="res.p2.1">Built a 3-page Power BI dashboard — Activity Summary, Head-to-Head, and Product Explorer — tracking 39 Amazon listings across 5 competitor matchups for weekly movement in rank, price, deals, stock, and reviews</li>
-        <li data-i18n="res.p2.2">Modeled the data as a star schema with weekly snapshot facts and listing and date dimensions, shaped it in Power Query, and wrote DAX measures to flag where products are winning or losing week over week</li>
+        <li data-i18n="res.p2.1">Built a 3-page Power BI dashboard tracking 39 Amazon listings across 5 competitor matchups for weekly movement in rank, price, deals, stock, and reviews</li>
+        <li data-i18n="res.p2.2">Modeled it as a star schema in Power Query and wrote DAX measures to flag where products win or lose week over week</li>
+      </ul>
+
+      <h3 class="proj-title" data-i18n="res.p1.h">AI Email Automation</h3>
+      <p class="tags"><span>Python</span><span>Claude SDK</span><span>pytest</span><span>n8n</span><span>Square API</span></p>
+      <ul>
+        <li data-i18n="res.p1.1">Building an AI customer-support email project: set up the orders data source and Square + Claude API access, and wiring n8n nodes to look up orders and draft replies (in progress)</li>
+        <li data-i18n="res.p1.2">Designing a Claude SDK Python agent to return structured JSON with a confidence score, with pytest tests and a 20-email eval harness planned to check routing accuracy</li>
       </ul>
 
       <h3 class="proj-title" data-i18n="res.p3.h">Cybersecurity Awareness Presentation</h3>
