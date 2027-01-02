@@ -39,7 +39,21 @@
     <h1 data-i18n="cy.title">Inside a Hacker's Playbook</h1>
     <p class="cy-sub" data-i18n="cy.sub">During my internship at Ford Gum, I showed different departments across the company exactly how attackers steal credentials — through a safe, hands-on demo I built myself. Using an open-source phishing-simulation tool (microsoftlogin-phishing), I ran a fake Microsoft login, captured the test credentials into an Excel environment I set up, generated a list of common passwords with Claude, and cracked the password-protected files with John the Ripper.</p>
 
+    <section class="cy-deck">
+      <h2 data-i18n="cy.deck.h">The presentation I gave</h2>
+      <div class="deck-viewer">
+        <button type="button" class="deck-arrow deck-prev" aria-label="Previous slide">&lsaquo;</button>
+        <div class="deck-frame">
+          <img class="deck-slide" src="slides/slide-1.jpg" alt="Presentation slide 1" width="1600" height="900">
+        </div>
+        <button type="button" class="deck-arrow deck-next" aria-label="Next slide">&rsaquo;</button>
+      </div>
+      <p class="deck-counter">1 / 6</p>
+    </section>
+
     <section class="cy-sim" id="sim">
+      <h2 class="cy-sim-h" data-i18n="cy.sim.h">Try the live demo</h2>
+      <p class="cy-sim-lead" data-i18n="cy.sim.lead">I presented this live over a Teams call. While the group watched, I sent a fake phishing email, then opened my spreadsheet and showed them I'd just captured the "passwords" they typed. The demo below is a safe recreation of that moment.</p>
       <div class="sim-stage">
         <span class="sim-badge" data-i18n="cy.sim.badge">SIMULATION</span>
 
@@ -95,18 +109,6 @@
         <button type="button" class="sim-restart" hidden data-i18n="cy.sim.restart">↺ Start over</button>
       </div>
       <p class="sim-note" data-i18n="cy.sim.note">The login is fake. Nothing you see is real, entered, or saved.</p>
-    </section>
-
-    <section class="cy-deck">
-      <h2 data-i18n="cy.deck.h">The presentation I gave</h2>
-      <div class="deck-viewer">
-        <button type="button" class="deck-arrow deck-prev" aria-label="Previous slide">&lsaquo;</button>
-        <div class="deck-frame">
-          <img class="deck-slide" src="slides/slide-1.jpg" alt="Presentation slide 1" width="1600" height="900">
-        </div>
-        <button type="button" class="deck-arrow deck-next" aria-label="Next slide">&rsaquo;</button>
-      </div>
-      <p class="deck-counter">1 / 6</p>
     </section>
 
     <p class="cy-tools"><strong data-i18n="cy.tools.lbl">Tools</strong> · <span data-i18n="cy.tools">microsoftlogin-phishing · John the Ripper · Excel · phishing simulation · security awareness training</span></p>

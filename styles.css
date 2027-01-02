@@ -1831,3 +1831,10 @@ a.proj-card:hover .proj-link { text-decoration: underline; }
 .da-hero { margin-bottom: 1.2rem; }
 .da-live { margin-top: 0; }
 .da-live .da-source-note { margin: 0.9rem auto 1.1rem; text-align: center; color: #9a7486; }
+
+/* ===== Cybersecurity: space between the slideshow and the demo below it ===== */
+.cy-deck + .cy-sim { margin-top: 3rem; }
+
+.cy-sim-h { color: var(--berry); font-family: "DM Serif Display", Georgia, serif; font-weight: 400; text-align: center; margin: 0 0 1.2rem; }
+
+.cy-sim-lead { max-width: 640px; margin: -0.4rem auto 1.4rem; text-align: center; color: var(--plum); line-height: 1.6; }
