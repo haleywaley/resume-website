@@ -46,7 +46,7 @@
 
     <section>
       <h2 data-i18n="proj.look.h">A Look Into the Project</h2>
-      <p class="tour-note" data-i18n="tour.warn">⚠️ A warning icon on a node means that part isn't fully set up yet — I'm still building it out.</p>
+      <p class="tour-note" data-i18n="tour.warn">✅ The green path is a real test run: one test email going all the way through. The order lookup uses mock data for now.</p>
       <div class="tour-top is-hidden">
         <div class="tour-caption" id="flow-caption">
           <span class="tour-step"></span>
@@ -64,7 +64,7 @@
         </div>
         <div class="tour-frame">
           <div class="tour-stage">
-            <img src="n8n-workflow.png" alt="The n8n workflow: an Outlook trigger feeding decision nodes, a Square API order lookup, a Claude prompt node, and a confidence check that either sends the reply or alerts the team">
+            <img src="n8n-workflow.png" alt="The n8n workflow: an email trigger feeding decision nodes, a mock order lookup, a Claude reply node, a JSON parsing step, and a confidence check that either sends the reply or alerts the team">
           </div>
           <div class="tour-ring" aria-hidden="true"></div>
           <div class="tour-start-wrap">
@@ -78,9 +78,9 @@
     <section>
       <h2 data-i18n="proj.how.h">How It Works</h2>
       <ol class="steps">
-        <li data-i18n="proj.how.1"><strong>Trigger:</strong> A Microsoft Outlook trigger starts the workflow whenever a new email arrives.</li>
+        <li data-i18n="proj.how.1"><strong>Trigger:</strong> An email (IMAP) trigger starts the workflow whenever a new email arrives, then puts it into a consistent format.</li>
         <li data-i18n="proj.how.2"><strong>Sort:</strong> Conditional logic checks whether the email is about an order or a general question.</li>
-        <li data-i18n="proj.how.3"><strong>Look up:</strong> For order questions, the workflow pulls out the order number and calls the Square API over HTTP to find the order. If there's no order number, it emails the customer to ask for one.</li>
+        <li data-i18n="proj.how.3"><strong>Look up:</strong> For order questions, the workflow pulls out the order number and looks up the order, using mock data while I test. If there's no order number, it emails the customer to ask for one.</li>
         <li data-i18n="proj.how.4"><strong>Match:</strong> General questions are matched against an answer key I wrote, a document of common questions and approved responses.</li>
         <li data-i18n="proj.how.5"><strong>Draft:</strong> Claude, Anthropic's AI model, writes a personalized reply using the order details or the matching answer.</li>
         <li data-i18n="proj.how.6"><strong>Check:</strong> A confidence check sends replies scoring 95% or higher straight to the customer. Anything lower alerts the team for a manual review.</li>
@@ -99,12 +99,12 @@
 
     <section>
       <h2 data-i18n="proj.role.h">My Role</h2>
-      <p data-i18n="proj.role">Nobody asked me to automate the inbox. I designed the workflow, built each node in n8n, wrote the answer key the AI draws from, and set up the order lookup through the Square API. I'm now configuring and testing each branch to make sure the replies are accurate before it goes live.</p>
+      <p data-i18n="proj.role">Nobody asked me to automate the inbox. I designed the workflow, built each node in n8n, wrote the answer key the AI draws from, and set up the order lookup, which runs on mock data for now. I'm now testing each branch to make sure the replies are accurate before it goes live.</p>
     </section>
 
     <section>
       <h2 data-i18n="proj.tools.h">Tools &amp; Skills Used</h2>
-      <p data-i18n="proj.tools">n8n, Microsoft Outlook, Square API, HTTP requests, Claude (Anthropic), conditional logic, prompt design, workflow design</p>
+      <p data-i18n="proj.tools">n8n, IMAP email, Claude API (Anthropic), JSON, conditional logic, prompt design, workflow design</p>
     </section>
     <section class="demo">
       <h2 data-i18n="proj.demo.h">Try It Yourself</h2>
