@@ -8,14 +8,14 @@
   <!-- Link preview (LinkedIn, Slack, texts, etc.) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Haley Johnson | AI Email Automation">
-  <meta property="og:description" content="An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude — walk the live flow.">
+  <meta property="og:description" content="An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude — watch it run.">
   <meta property="og:image" content="https://haleywaley.github.io/resume-website/preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:url" content="https://haleywaley.github.io/resume-website/project.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Haley Johnson | AI Email Automation">
-  <meta name="twitter:description" content="An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude — walk the live flow.">
+  <meta name="twitter:description" content="An n8n workflow that reads customer emails, looks up orders, and drafts replies with Claude — watch it run.">
   <meta name="twitter:image" content="https://haleywaley.github.io/resume-website/preview.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -45,34 +45,16 @@
     </section>
 
     <section>
-      <h2 data-i18n="proj.look.h">A Look Into the Project</h2>
-      <p class="tour-note" data-i18n="tour.warn">✅ The green path is a real test run: one test email going all the way through. The orders are made-up sample data.</p>
-      <div class="tour-top is-hidden">
-        <div class="tour-caption" id="flow-caption">
-          <span class="tour-step"></span>
-          <h3 class="tour-title"></h3>
-          <p class="tour-text"></p>
-        </div>
-        <div class="tour-controls">
-          <button class="tour-step-btn tour-prev" type="button" data-i18n="tour.prev">‹ Previous</button>
-          <button class="tour-step-btn tour-next" type="button" data-i18n="tour.next">Next ›</button>
-        </div>
-      </div>
-      <figure class="window tour not-started" id="flow-tour">
+      <h2 data-i18n="proj.video.h">Watch It Run</h2>
+      <figure class="window run-video">
         <div class="window-bar" aria-hidden="true">
-          <p>n8n · email-automation</p>
+          <p>n8n · screen recording</p>
         </div>
-        <div class="tour-frame">
-          <div class="tour-stage">
-            <img src="n8n-workflow.png" alt="The n8n workflow: an email trigger feeding decision nodes, a mock order lookup, a Claude reply node, a JSON parsing step, and a confidence check that either sends the reply or alerts the team">
-          </div>
-          <div class="tour-ring" aria-hidden="true"></div>
-          <div class="tour-start-wrap">
-            <button class="tour-start" type="button" data-i18n="tour.start">▶ Start tour</button>
-          </div>
-        </div>
+        <video controls muted playsinline preload="metadata" poster="n8n-demo-poster.jpg" width="1756" height="954" aria-label="Screen recording of the n8n workflow running on a test email, then the reply it sent shown in an Outlook inbox">
+          <source src="n8n-demo.mp4" type="video/mp4">
+        </video>
       </figure>
-      <p class="tour-hint" data-i18n="tour.hint">👆 Step through the flow with Previous / Next.</p>
+      <p class="run-note" data-i18n="proj.video.p">This is a real recording of my workflow running in n8n, followed by a screenshot of the reply it sent. The order is made up.</p>
     </section>
 
     <section>
@@ -105,26 +87,6 @@
     <section>
       <h2 data-i18n="proj.tools.h">Tools &amp; Skills Used</h2>
       <p data-i18n="proj.tools">n8n, IMAP email, Claude API (Anthropic), JSON, conditional logic, prompt design, workflow design</p>
-    </section>
-    <section class="demo">
-      <h2 data-i18n="proj.demo.h">Try It Yourself</h2>
-      <p data-i18n="proj.demo.p">You're the workflow. Drag the arrow from the email to the node it should go to next. (A simplified demo with sample data. You can also just tap a node.)</p>
-      <div class="demo-board">
-        <svg class="demo-lines" aria-hidden="true"><path class="demo-line"></path></svg>
-        <div class="demo-email">
-          <p class="demo-email-label"></p>
-          <p class="demo-email-text"></p>
-          <span class="demo-handle" title="Drag me"></span>
-        </div>
-        <div class="demo-targets">
-          <button type="button" class="demo-target" data-route="lookup"></button>
-          <button type="button" class="demo-target" data-route="ask"></button>
-          <button type="button" class="demo-target" data-route="answer"></button>
-        </div>
-      </div>
-      <div class="demo-after" aria-hidden="true"></div>
-      <p class="demo-status" aria-live="polite"></p>
-      <button type="button" class="demo-next"></button>
     </section>
   </main>
 
