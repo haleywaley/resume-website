@@ -37,7 +37,7 @@
 
   <main class="page-card">
     <h1 data-i18n="proj.title">AI Email Automation</h1>
-    <p data-i18n="proj.intro">An n8n workflow that reads incoming customer emails, looks up order details, and drafts replies with AI, built during my Analytics/Marketing internship at Ford Gum.</p>
+    <p data-i18n="proj.intro">An n8n workflow that reads customer emails, looks up order details, and drafts replies with AI. I built it during my internship at Ford Gum to show that customer replies could be automated, using made-up data for a pretend candy shop called Sparkle Sweets.</p>
 
     <section>
       <h2 data-i18n="proj.problem.h">The Problem</h2>
@@ -46,7 +46,7 @@
 
     <section>
       <h2 data-i18n="proj.look.h">A Look Into the Project</h2>
-      <p class="tour-note" data-i18n="tour.warn">✅ The green path is a real test run: one test email going all the way through. The order lookup uses mock data for now.</p>
+      <p class="tour-note" data-i18n="tour.warn">✅ The green path is a real test run: one test email going all the way through. The orders are made-up sample data.</p>
       <div class="tour-top is-hidden">
         <div class="tour-caption" id="flow-caption">
           <span class="tour-step"></span>
@@ -80,7 +80,7 @@
       <ol class="steps">
         <li data-i18n="proj.how.1"><strong>Trigger:</strong> An email (IMAP) trigger starts the workflow whenever a new email arrives, then puts it into a consistent format.</li>
         <li data-i18n="proj.how.2"><strong>Sort:</strong> Conditional logic checks whether the email is about an order or a general question.</li>
-        <li data-i18n="proj.how.3"><strong>Look up:</strong> For order questions, the workflow pulls out the order number and looks up the order, using mock data while I test. If there's no order number, it emails the customer to ask for one.</li>
+        <li data-i18n="proj.how.3"><strong>Look up:</strong> For order questions, the workflow pulls out the order number and finds the order in the sample data. If there's no order number, it emails the customer to ask for one.</li>
         <li data-i18n="proj.how.4"><strong>Match:</strong> General questions are matched against an answer key I wrote, a document of common questions and approved responses.</li>
         <li data-i18n="proj.how.5"><strong>Draft:</strong> Claude, Anthropic's AI model, writes a personalized reply using the order details or the matching answer.</li>
         <li data-i18n="proj.how.6"><strong>Check:</strong> A confidence check sends replies scoring 95% or higher straight to the customer. Anything lower alerts the team for a manual review.</li>
@@ -99,7 +99,7 @@
 
     <section>
       <h2 data-i18n="proj.role.h">My Role</h2>
-      <p data-i18n="proj.role">Nobody asked me to automate the inbox. I designed the workflow, built each node in n8n, wrote the answer key the AI draws from, and set up the order lookup, which runs on mock data for now. I'm now testing each branch to make sure the replies are accurate before it goes live.</p>
+      <p data-i18n="proj.role">Nobody asked me to automate the inbox. I designed the workflow, built each node in n8n, wrote the answer key the AI draws from, set up the order lookup with made-up data, and ran a test email through it from start to finish.</p>
     </section>
 
     <section>
